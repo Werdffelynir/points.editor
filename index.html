@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shape Editor</title>
+    <link rel="stylesheet" href="assets/grid.css">
+    <link rel="stylesheet" href="assets/ui.css">
+    <style>
+        body {
+
+        }
+        #app{}
+        #left{}
+        #right{
+            background-color: #2b2b2b;
+            color: #88a66b;
+            border-left: 10px solid #483D8B;
+            max-width: 400px;
+        }
+        #output{
+            background-color: #252525;
+            color: #f8ff79;
+            word-wrap: break-word;
+            word-break: break-all;
+        }
+        #editor {
+            /*border: 10px solid #483D8B;*/
+        }
+        .conf_box{
+            border-bottom: 10px solid #483D8B;
+            padding: 15px;
+        }
+        .shape_cache{
+            user-select: none;
+
+        }
+        .shape_cache span{
+            font-size: 20px;
+            font-variant: all-petite-caps;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .prev{
+            color: #636e9d;
+        }
+        .dele{
+            color: #ea3737;
+        }
+        #output{
+            font-size: 95%;
+            font-family: "Consolas", "SF Mono", "DejaVu Sans Mono", "Ubuntu Mono", monospace, "Roboto Mono";
+        }
+        .info {
+            font-size: 82%;
+            font-style: italic;
+            color: #9d9d9d;
+            padding-left: 20px;
+        }
+        #tip{
+            position: absolute;
+            min-width: 60px;
+            min-height: 20px;
+            border: 0px solid #302a54;
+            background-color: #232227;
+            color: #5cda95;
+            padding: 1px 4px 0px 4px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div id="tip"></div>
+<div id="app" class="table">
+    <div id="left" class="width-60 valign-top ">
+        <canvas id="editor"></canvas>
+        <div class="info">Hold down Ctrl and click to delete a point </div>
+    </div>
+    <div id="right" class=" valign-top">
+        <div class="conf_box">
+            <select name="size" id="onSize">
+                <option value="16">16</option>
+                <option value="32" selected>32</option>
+                <option value="64">64</option>
+                <option value="128">128</option>
+                <option value="256">256</option>
+                <option value="512">512</option>
+            </select>
+        </div>
+
+        <div class="conf_box">
+            <input type="checkbox" name="onCenter" id="onCenter" checked>
+            <label for="onCenter"> On Center</label>
+        </div>
+
+        <div class="conf_box">
+            <div id="onClear" class="button">Clear</div>
+        </div>
+
+        <div class="conf_box">
+            <div id="onOutput" class="button">Output</div>
+        </div>
+
+        <div class="conf_box">
+            <div id="onSave" class="button">Save current shape</div>
+        </div>
+        <div class="conf_box">
+            <div id="onLoadedCache">
+                <div class="shape_cache"><span class="prev">PREVIEW</span> (5pt) load preview <span class="dele">DELETE</span> </div>
+            </div>
+        </div>
+
+        <div class="conf_box">
+            <span id="output"></span>
+        </div>
+    </div>
+</div>
+
+
+<script src="./scripts/ShapeEditor.js"></script>
+<script src="./scripts/ShapeSetManager.js"></script>
+<script >
+
+    const canvas = document.getElementById('editor');
+    canvas.width = 800;
+    canvas.height = 800;
+    const output = document.getElementById('output');
+    const onOutput = document.getElementById('onOutput');
+    const onClear = document.getElementById('onClear');
+    const onSize = document.getElementById('onSize');
+    const onCenter = document.getElementById('onCenter');
+    const onSave = document.getElementById('onSave');
+    const onLoadedCache = document.getElementById('onLoadedCache');
+    const tip = document.getElementById('tip');
+
+    const manager = new ShapeSetManager();
+    const editor = new ShapeEditor(canvas, true);
+
+    function showCurrentOutput() {
+        let pointsArr = [];
+        editor.points.forEach((point) => {
+            pointsArr = [...pointsArr, ...Object.values(point)]
+        });
+
+        console.log('Points Object: ', JSON.stringify(editor.points))
+        console.log('Points Array: ', JSON.stringify(pointsArr))
+
+        output.textContent = JSON.stringify(pointsArr);
+
+    }
+    onOutput.addEventListener('click', () => {
+        // editor.logPoints();
+        // output.textContent = JSON.stringify(editor.points); //, null, 4
+        showCurrentOutput();
+    });
+
+    onCenter.addEventListener('change', (e) => {
+        editor.reCentered(e.target.checked);
+    });
+
+    onClear.addEventListener('click', () => {
+        editor.clearPoints();
+    });
+
+    onSize.addEventListener('change', (e) => {
+        editor.reSize(e.target.value);
+    });
+
+
+    onSave.addEventListener('click', () => {
+        if (editor.points.length) {
+            let _name = 'shape_' + (Math.random() * 1000).toFixed(3);
+            manager.saveSet(_name, editor.points);
+            loadCachedShapes();
+        }
+    });
+
+    onLoadedCache.addEventListener('click', (e) => {
+        const id = e.target.getAttribute('data-id');
+        if (e.target.classList.contains('dele')) {
+            manager.deleteSet(id)
+            loadCachedShapes();
+
+            editor.clearPoints();
+            showCurrentOutput();
+        }
+        if (e.target.classList.contains('prev')) {
+            editor.points = manager.loadSet(id)
+            editor.draw();
+            showCurrentOutput();
+        }
+    });
+
+
+    function loadCachedShapes() {
+        onLoadedCache.textContent = '';
+        manager.listSets().forEach((name) => {
+            let points = manager.loadSet(name)
+            let item = document.createElement('div');
+            item.className = 'shape_cache';
+            item.innerHTML = `
+<span class="prev" data-id="${name}">PREVIEW</span>
+ load preview
+<span class="dele" data-id="${name}">DELETE</span>
+        `;
+            onLoadedCache.appendChild(item);
+        });
+    }
+    loadCachedShapes();
+
+
+    const tipHelp = {
+        move(x, y, pos){
+            // tipHelp.show();
+            tip.style.marginLeft = (x+10) + 'px'
+            tip.style.marginTop = (y-30)+ 'px'
+            tip.textContent = `${pos.x}  ${pos.y}`;
+        },
+        show(){
+            if (tip.classList.contains('hide')) tip.classList.remove('hide')
+        },
+        hide(){
+            if (!tip.classList.contains('hide')) tip.classList.add('hide')
+        }
+    };
+
+    editor.onMousemove((pos, coordinate) => {
+        tipHelp.move(pos.x, pos.y, coordinate);
+    });
+    canvas.addEventListener('mouseover', (e) => {
+        tipHelp.show();
+    })
+    canvas.addEventListener('mouseleave', (e) => {
+        tipHelp.hide();
+    })
+</script>
+</body>
+</html>

@@ -1,0 +1,710 @@
+/** Reset */
+*{margin: 0; padding: 0;box-sizing: border-box;}
+html, body {margin: 0;padding: 0;}
+ul, ol{list-style: none}
+a{text-decoration: none}
+hr{
+    outline: none;
+    border: 2px solid #434343;
+}
+*:focus{outline: none}/** Rules */
+.absolute {position: absolute!important;}
+.relative {position: relative!important;}
+.fixed {position: fixed!important;}
+.static {position: static!important;}
+.inherit {position: inherit}
+.select-off{-webkit-user-select: none; -moz-user-select: none; user-select: none}
+.hidden{visibility: hidden!important;}
+.visibly,.show{visibility: hidden!important;}
+.none,.hide{display: none!important;}
+.block{display: block!important;}
+.inline{display: inline!important;}
+.inline-block{display: inline-block!important;}
+.filled{width: 100%; height: 100%;}
+
+
+.text-left{text-align:left}
+.text-right{text-align:right}
+.text-center{text-align:center}
+.font-bold{font-weight: bold}
+.font-italic{font-style: italic}
+.font-normal{font-style: normal; font-weight: normal}
+
+.padding-0{padding:0}
+.padding-top-0{padding-top:0}
+.padding-bottom-0{padding-bottom: 0}
+.padding-left-0{padding-left: 0}
+.padding-right-0{padding-right: 0}
+
+.margin-0{margin:0}
+.margin-top-0{margin-top:0}
+.margin-bottom-0{margin-bottom: 0}
+.margin-left-0{margin-left: 0}
+.margin-right-0{margin-right: 0}
+.margin-center{margin: 0 auto}
+
+.float-left{float: left}
+.float-right{float: right}
+
+.table{display:table; width:100%}
+.table>*{display:table-cell; vertical-align:middle}
+.table-cell{display:table-cell; vertical-align:middle}
+.table-row{display:table-row}
+.table-column{display:table-column}
+.table-capt{display:table-caption}
+
+.valign-baseline{vertical-align:baseline}
+.valign-bottom{vertical-align:bottom}
+.valign-middle{vertical-align:middle}
+.valign-top{vertical-align:top}
+
+
+.pt-1{padding-top:1rem}.pt-2{padding-top:2rem}.pt-3{padding-top:3rem}.pt-4{padding-top:4rem}.pt-5{padding-top:5rem}.pt-6{padding-top:6rem}.pt-7{padding-top:7rem}.pt-8{padding-top:8rem}.pt-9{padding-top:9rem}.pt-10{padding-top:10rem}.pt-11{padding-top:11rem}.pt-12{padding-top:12rem}.pt-14{padding-top:14rem}.pt-15{padding-top:15rem}.pt-20{padding-top:20rem}.pt-25{padding-top:25rem}.pt-30{padding-top:30rem}.pt-35{padding-top:35rem}.pt-40{padding-top:40rem}.pt-45{padding-top:45rem}.pt-50{padding-top:50rem}.pt-55{padding-top:55rem}.pt-60{padding-top:60rem}.pt-65{padding-top:65rem}.pt-70{padding-top:70rem}.pt-75{padding-top:75rem}.pt-80{padding-top:80rem}.pt-85{padding-top:85rem}.pt-90{padding-top:90rem}.pt-95{padding-top:95rem}.pt-100{padding-top:100rem}.pt-110{padding-top:110rem}.pt-120{padding-top:120rem}.pt-130{padding-top:130rem}.pt-140{padding-top:140rem}.pt-150{padding-top:150rem}.pt-160{padding-top:160rem}.pt-170{padding-top:170rem}.pt-180{padding-top:180rem}.pt-190{padding-top:190rem}.pt-200{padding-top:200rem}.pt-300{padding-top:300rem}.pt-400{padding-top:400rem}.pt-500{padding-top:500rem}.pt-600{padding-top:600rem}.pt-700{padding-top:700rem}.pt-800{padding-top:800rem}.pt-1000{padding-top:1000rem}
+.pb-1{padding-bottom:1rem}.pb-2{padding-bottom:2rem}.pb-3{padding-bottom:3rem}.pb-4{padding-bottom:4rem}.pb-5{padding-bottom:5rem}.pb-6{padding-bottom:6rem}.pb-7{padding-bottom:7rem}.pb-8{padding-bottom:8rem}.pb-9{padding-bottom:9rem}.pb-10{padding-bottom:10rem}.pb-11{padding-bottom:11rem}.pb-12{padding-bottom:12rem}.pb-14{padding-bottom:14rem}.pb-15{padding-bottom:15rem}.pb-20{padding-bottom:20rem}.pb-25{padding-bottom:25rem}.pb-30{padding-bottom:30rem}.pb-35{padding-bottom:35rem}.pb-40{padding-bottom:40rem}.pb-45{padding-bottom:45rem}.pb-50{padding-bottom:50rem}.pb-55{padding-bottom:55rem}.pb-60{padding-bottom:60rem}.pb-65{padding-bottom:65rem}.pb-70{padding-bottom:70rem}.pb-75{padding-bottom:75rem}.pb-80{padding-bottom:80rem}.pb-85{padding-bottom:85rem}.pb-90{padding-bottom:90rem}.pb-95{padding-bottom:95rem}.pb-100{padding-bottom:100rem}.pb-110{padding-bottom:110rem}.pb-120{padding-bottom:120rem}.pb-130{padding-bottom:130rem}.pb-140{padding-bottom:140rem}.pb-150{padding-bottom:150rem}.pb-160{padding-bottom:160rem}.pb-170{padding-bottom:170rem}.pb-180{padding-bottom:180rem}.pb-190{padding-bottom:190rem}.pb-200{padding-bottom:200rem}.pb-300{padding-bottom:300rem}.pb-400{padding-bottom:400rem}.pb-500{padding-bottom:500rem}.pb-600{padding-bottom:600rem}.pb-700{padding-bottom:700rem}.pb-800{padding-bottom:800rem}.pb-1000{padding-bottom:1000rem}
+.pl-1{padding-left:1rem}.pl-2{padding-left:2rem}.pl-3{padding-left:3rem}.pl-4{padding-left:4rem}.pl-5{padding-left:5rem}.pl-6{padding-left:6rem}.pl-7{padding-left:7rem}.pl-8{padding-left:8rem}.pl-9{padding-left:9rem}.pl-10{padding-left:10rem}.pl-11{padding-left:11rem}.pl-12{padding-left:12rem}.pl-14{padding-left:14rem}.pl-15{padding-left:15rem}.pl-20{padding-left:20rem}.pl-25{padding-left:25rem}.pl-30{padding-left:30rem}.pl-35{padding-left:35rem}.pl-40{padding-left:40rem}.pl-45{padding-left:45rem}.pl-50{padding-left:50rem}.pl-55{padding-left:55rem}.pl-60{padding-left:60rem}.pl-65{padding-left:65rem}.pl-70{padding-left:70rem}.pl-75{padding-left:75rem}.pl-80{padding-left:80rem}.pl-85{padding-left:85rem}.pl-90{padding-left:90rem}.pl-95{padding-left:95rem}.pl-100{padding-left:100rem}.pl-110{padding-left:110rem}.pl-120{padding-left:120rem}.pl-130{padding-left:130rem}.pl-140{padding-left:140rem}.pl-150{padding-left:150rem}.pl-160{padding-left:160rem}.pl-170{padding-left:170rem}.pl-180{padding-left:180rem}.pl-190{padding-left:190rem}.pl-200{padding-left:200rem}.pl-300{padding-left:300rem}.pl-400{padding-left:400rem}.pl-500{padding-left:500rem}.pl-600{padding-left:600rem}.pl-700{padding-left:700rem}.pl-800{padding-left:800rem}.pl-1000{padding-left:1000rem}
+.pr-1{padding-right:1rem}.pr-2{padding-right:2rem}.pr-3{padding-right:3rem}.pr-4{padding-right:4rem}.pr-5{padding-right:5rem}.pr-6{padding-right:6rem}.pr-7{padding-right:7rem}.pr-8{padding-right:8rem}.pr-9{padding-right:9rem}.pr-10{padding-right:10rem}.pr-11{padding-right:11rem}.pr-12{padding-right:12rem}.pr-14{padding-right:14rem}.pr-15{padding-right:15rem}.pr-20{padding-right:20rem}.pr-25{padding-right:25rem}.pr-30{padding-right:30rem}.pr-35{padding-right:35rem}.pr-40{padding-right:40rem}.pr-45{padding-right:45rem}.pr-50{padding-right:50rem}.pr-55{padding-right:55rem}.pr-60{padding-right:60rem}.pr-65{padding-right:65rem}.pr-70{padding-right:70rem}.pr-75{padding-right:75rem}.pr-80{padding-right:80rem}.pr-85{padding-right:85rem}.pr-90{padding-right:90rem}.pr-95{padding-right:95rem}.pr-100{padding-right:100rem}.pr-110{padding-right:110rem}.pr-120{padding-right:120rem}.pr-130{padding-right:130rem}.pr-140{padding-right:140rem}.pr-150{padding-right:150rem}.pr-160{padding-right:160rem}.pr-170{padding-right:170rem}.pr-180{padding-right:180rem}.pr-190{padding-right:190rem}.pr-200{padding-right:200rem}.pr-300{padding-right:300rem}.pr-400{padding-right:400rem}.pr-500{padding-right:500rem}.pr-600{padding-right:600rem}.pr-700{padding-right:700rem}.pr-800{padding-right:800rem}.pr-1000{padding-right:1000rem}
+.padding-top-1{padding-top:1rem}.padding-top-2{padding-top:2rem}.padding-top-3{padding-top:3rem}.padding-top-4{padding-top:4rem}.padding-top-5{padding-top:5rem}.padding-top-6{padding-top:6rem}.padding-top-7{padding-top:7rem}.padding-top-8{padding-top:8rem}.padding-top-9{padding-top:9rem}.padding-top-10{padding-top:10rem}.padding-top-11{padding-top:11rem}.padding-top-12{padding-top:12rem}.padding-top-14{padding-top:14rem}.padding-top-15{padding-top:15rem}.padding-top-20{padding-top:20rem}.padding-top-25{padding-top:25rem}.padding-top-30{padding-top:30rem}.padding-top-35{padding-top:35rem}.padding-top-40{padding-top:40rem}.padding-top-45{padding-top:45rem}.padding-top-50{padding-top:50rem}.padding-top-55{padding-top:55rem}.padding-top-60{padding-top:60rem}.padding-top-65{padding-top:65rem}.padding-top-70{padding-top:70rem}.padding-top-75{padding-top:75rem}.padding-top-80{padding-top:80rem}.padding-top-85{padding-top:85rem}.padding-top-90{padding-top:90rem}.padding-top-95{padding-top:95rem}.padding-top-100{padding-top:100rem}.padding-top-110{padding-top:110rem}.padding-top-120{padding-top:120rem}.padding-top-130{padding-top:130rem}.padding-top-140{padding-top:140rem}.padding-top-150{padding-top:150rem}.padding-top-160{padding-top:160rem}.padding-top-170{padding-top:170rem}.padding-top-180{padding-top:180rem}.padding-top-190{padding-top:190rem}.padding-top-200{padding-top:200rem}.padding-top-300{padding-top:300rem}.padding-top-400{padding-top:400rem}.padding-top-500{padding-top:500rem}.padding-top-600{padding-top:600rem}.padding-top-700{padding-top:700rem}.padding-top-800{padding-top:800rem}.padding-top-1000{padding-top:1000rem}
+.padding-bottom-1{padding-bottom:1rem}.padding-bottom-2{padding-bottom:2rem}.padding-bottom-3{padding-bottom:3rem}.padding-bottom-4{padding-bottom:4rem}.padding-bottom-5{padding-bottom:5rem}.padding-bottom-6{padding-bottom:6rem}.padding-bottom-7{padding-bottom:7rem}.padding-bottom-8{padding-bottom:8rem}.padding-bottom-9{padding-bottom:9rem}.padding-bottom-10{padding-bottom:10rem}.padding-bottom-11{padding-bottom:11rem}.padding-bottom-12{padding-bottom:12rem}.padding-bottom-14{padding-bottom:14rem}.padding-bottom-15{padding-bottom:15rem}.padding-bottom-20{padding-bottom:20rem}.padding-bottom-25{padding-bottom:25rem}.padding-bottom-30{padding-bottom:30rem}.padding-bottom-35{padding-bottom:35rem}.padding-bottom-40{padding-bottom:40rem}.padding-bottom-45{padding-bottom:45rem}.padding-bottom-50{padding-bottom:50rem}.padding-bottom-55{padding-bottom:55rem}.padding-bottom-60{padding-bottom:60rem}.padding-bottom-65{padding-bottom:65rem}.padding-bottom-70{padding-bottom:70rem}.padding-bottom-75{padding-bottom:75rem}.padding-bottom-80{padding-bottom:80rem}.padding-bottom-85{padding-bottom:85rem}.padding-bottom-90{padding-bottom:90rem}.padding-bottom-95{padding-bottom:95rem}.padding-bottom-100{padding-bottom:100rem}.padding-bottom-110{padding-bottom:110rem}.padding-bottom-120{padding-bottom:120rem}.padding-bottom-130{padding-bottom:130rem}.padding-bottom-140{padding-bottom:140rem}.padding-bottom-150{padding-bottom:150rem}.padding-bottom-160{padding-bottom:160rem}.padding-bottom-170{padding-bottom:170rem}.padding-bottom-180{padding-bottom:180rem}.padding-bottom-190{padding-bottom:190rem}.padding-bottom-200{padding-bottom:200rem}.padding-bottom-300{padding-bottom:300rem}.padding-bottom-400{padding-bottom:400rem}.padding-bottom-500{padding-bottom:500rem}.padding-bottom-600{padding-bottom:600rem}.padding-bottom-700{padding-bottom:700rem}.padding-bottom-800{padding-bottom:800rem}.padding-bottom-1000{padding-bottom:1000rem}
+.padding-left-1{padding-left:1rem}.padding-left-2{padding-left:2rem}.padding-left-3{padding-left:3rem}.padding-left-4{padding-left:4rem}.padding-left-5{padding-left:5rem}.padding-left-6{padding-left:6rem}.padding-left-7{padding-left:7rem}.padding-left-8{padding-left:8rem}.padding-left-9{padding-left:9rem}.padding-left-10{padding-left:10rem}.padding-left-11{padding-left:11rem}.padding-left-12{padding-left:12rem}.padding-left-14{padding-left:14rem}.padding-left-15{padding-left:15rem}.padding-left-20{padding-left:20rem}.padding-left-25{padding-left:25rem}.padding-left-30{padding-left:30rem}.padding-left-35{padding-left:35rem}.padding-left-40{padding-left:40rem}.padding-left-45{padding-left:45rem}.padding-left-50{padding-left:50rem}.padding-left-55{padding-left:55rem}.padding-left-60{padding-left:60rem}.padding-left-65{padding-left:65rem}.padding-left-70{padding-left:70rem}.padding-left-75{padding-left:75rem}.padding-left-80{padding-left:80rem}.padding-left-85{padding-left:85rem}.padding-left-90{padding-left:90rem}.padding-left-95{padding-left:95rem}.padding-left-100{padding-left:100rem}.padding-left-110{padding-left:110rem}.padding-left-120{padding-left:120rem}.padding-left-130{padding-left:130rem}.padding-left-140{padding-left:140rem}.padding-left-150{padding-left:150rem}.padding-left-160{padding-left:160rem}.padding-left-170{padding-left:170rem}.padding-left-180{padding-left:180rem}.padding-left-190{padding-left:190rem}.padding-left-200{padding-left:200rem}.padding-left-300{padding-left:300rem}.padding-left-400{padding-left:400rem}.padding-left-500{padding-left:500rem}.padding-left-600{padding-left:600rem}.padding-left-700{padding-left:700rem}.padding-left-800{padding-left:800rem}.padding-left-1000{padding-left:1000rem}
+.padding-right-1{padding-right:1rem}.padding-right-2{padding-right:2rem}.padding-right-3{padding-right:3rem}.padding-right-4{padding-right:4rem}.padding-right-5{padding-right:5rem}.padding-right-6{padding-right:6rem}.padding-right-7{padding-right:7rem}.padding-right-8{padding-right:8rem}.padding-right-9{padding-right:9rem}.padding-right-10{padding-right:10rem}.padding-right-11{padding-right:11rem}.padding-right-12{padding-right:12rem}.padding-right-14{padding-right:14rem}.padding-right-15{padding-right:15rem}.padding-right-20{padding-right:20rem}.padding-right-25{padding-right:25rem}.padding-right-30{padding-right:30rem}.padding-right-35{padding-right:35rem}.padding-right-40{padding-right:40rem}.padding-right-45{padding-right:45rem}.padding-right-50{padding-right:50rem}.padding-right-55{padding-right:55rem}.padding-right-60{padding-right:60rem}.padding-right-65{padding-right:65rem}.padding-right-70{padding-right:70rem}.padding-right-75{padding-right:75rem}.padding-right-80{padding-right:80rem}.padding-right-85{padding-right:85rem}.padding-right-90{padding-right:90rem}.padding-right-95{padding-right:95rem}.padding-right-100{padding-right:100rem}.padding-right-110{padding-right:110rem}.padding-right-120{padding-right:120rem}.padding-right-130{padding-right:130rem}.padding-right-140{padding-right:140rem}.padding-right-150{padding-right:150rem}.padding-right-160{padding-right:160rem}.padding-right-170{padding-right:170rem}.padding-right-180{padding-right:180rem}.padding-right-190{padding-right:190rem}.padding-right-200{padding-right:200rem}.padding-right-300{padding-right:300rem}.padding-right-400{padding-right:400rem}.padding-right-500{padding-right:500rem}.padding-right-600{padding-right:600rem}.padding-right-700{padding-right:700rem}.padding-right-800{padding-right:800rem}.padding-right-1000{padding-right:1000rem}
+.pt-1rem{padding-top:1rem}.pt-2rem{padding-top:2rem}.pt-3rem{padding-top:3rem}.pt-4rem{padding-top:4rem}.pt-5rem{padding-top:5rem}.pt-6rem{padding-top:6rem}.pt-7rem{padding-top:7rem}.pt-8rem{padding-top:8rem}.pt-9rem{padding-top:9rem}.pt-10rem{padding-top:10rem}.pt-11rem{padding-top:11rem}.pt-12rem{padding-top:12rem}.pt-14rem{padding-top:14rem}.pt-15rem{padding-top:15rem}.pt-20rem{padding-top:20rem}.pt-25rem{padding-top:25rem}.pt-30rem{padding-top:30rem}.pt-35rem{padding-top:35rem}.pt-40rem{padding-top:40rem}.pt-45rem{padding-top:45rem}.pt-50rem{padding-top:50rem}.pt-55rem{padding-top:55rem}.pt-60rem{padding-top:60rem}.pt-65rem{padding-top:65rem}.pt-70rem{padding-top:70rem}.pt-75rem{padding-top:75rem}.pt-80rem{padding-top:80rem}.pt-85rem{padding-top:85rem}.pt-90rem{padding-top:90rem}.pt-95rem{padding-top:95rem}.pt-100rem{padding-top:100rem}.pt-110rem{padding-top:110rem}.pt-120rem{padding-top:120rem}.pt-130rem{padding-top:130rem}.pt-140rem{padding-top:140rem}.pt-150rem{padding-top:150rem}.pt-160rem{padding-top:160rem}.pt-170rem{padding-top:170rem}.pt-180rem{padding-top:180rem}.pt-190rem{padding-top:190rem}.pt-200rem{padding-top:200rem}.pt-300rem{padding-top:300rem}.pt-400rem{padding-top:400rem}.pt-500rem{padding-top:500rem}.pt-600rem{padding-top:600rem}.pt-700rem{padding-top:700rem}.pt-800rem{padding-top:800rem}.pt-1000rem{padding-top:1000rem}
+.pb-1rem{padding-bottom:1rem}.pb-2rem{padding-bottom:2rem}.pb-3rem{padding-bottom:3rem}.pb-4rem{padding-bottom:4rem}.pb-5rem{padding-bottom:5rem}.pb-6rem{padding-bottom:6rem}.pb-7rem{padding-bottom:7rem}.pb-8rem{padding-bottom:8rem}.pb-9rem{padding-bottom:9rem}.pb-10rem{padding-bottom:10rem}.pb-11rem{padding-bottom:11rem}.pb-12rem{padding-bottom:12rem}.pb-14rem{padding-bottom:14rem}.pb-15rem{padding-bottom:15rem}.pb-20rem{padding-bottom:20rem}.pb-25rem{padding-bottom:25rem}.pb-30rem{padding-bottom:30rem}.pb-35rem{padding-bottom:35rem}.pb-40rem{padding-bottom:40rem}.pb-45rem{padding-bottom:45rem}.pb-50rem{padding-bottom:50rem}.pb-55rem{padding-bottom:55rem}.pb-60rem{padding-bottom:60rem}.pb-65rem{padding-bottom:65rem}.pb-70rem{padding-bottom:70rem}.pb-75rem{padding-bottom:75rem}.pb-80rem{padding-bottom:80rem}.pb-85rem{padding-bottom:85rem}.pb-90rem{padding-bottom:90rem}.pb-95rem{padding-bottom:95rem}.pb-100rem{padding-bottom:100rem}.pb-110rem{padding-bottom:110rem}.pb-120rem{padding-bottom:120rem}.pb-130rem{padding-bottom:130rem}.pb-140rem{padding-bottom:140rem}.pb-150rem{padding-bottom:150rem}.pb-160rem{padding-bottom:160rem}.pb-170rem{padding-bottom:170rem}.pb-180rem{padding-bottom:180rem}.pb-190rem{padding-bottom:190rem}.pb-200rem{padding-bottom:200rem}.pb-300rem{padding-bottom:300rem}.pb-400rem{padding-bottom:400rem}.pb-500rem{padding-bottom:500rem}.pb-600rem{padding-bottom:600rem}.pb-700rem{padding-bottom:700rem}.pb-800rem{padding-bottom:800rem}.pb-1000rem{padding-bottom:1000rem}
+.pl-1rem{padding-left:1rem}.pl-2rem{padding-left:2rem}.pl-3rem{padding-left:3rem}.pl-4rem{padding-left:4rem}.pl-5rem{padding-left:5rem}.pl-6rem{padding-left:6rem}.pl-7rem{padding-left:7rem}.pl-8rem{padding-left:8rem}.pl-9rem{padding-left:9rem}.pl-10rem{padding-left:10rem}.pl-11rem{padding-left:11rem}.pl-12rem{padding-left:12rem}.pl-14rem{padding-left:14rem}.pl-15rem{padding-left:15rem}.pl-20rem{padding-left:20rem}.pl-25rem{padding-left:25rem}.pl-30rem{padding-left:30rem}.pl-35rem{padding-left:35rem}.pl-40rem{padding-left:40rem}.pl-45rem{padding-left:45rem}.pl-50rem{padding-left:50rem}.pl-55rem{padding-left:55rem}.pl-60rem{padding-left:60rem}.pl-65rem{padding-left:65rem}.pl-70rem{padding-left:70rem}.pl-75rem{padding-left:75rem}.pl-80rem{padding-left:80rem}.pl-85rem{padding-left:85rem}.pl-90rem{padding-left:90rem}.pl-95rem{padding-left:95rem}.pl-100rem{padding-left:100rem}.pl-110rem{padding-left:110rem}.pl-120rem{padding-left:120rem}.pl-130rem{padding-left:130rem}.pl-140rem{padding-left:140rem}.pl-150rem{padding-left:150rem}.pl-160rem{padding-left:160rem}.pl-170rem{padding-left:170rem}.pl-180rem{padding-left:180rem}.pl-190rem{padding-left:190rem}.pl-200rem{padding-left:200rem}.pl-300rem{padding-left:300rem}.pl-400rem{padding-left:400rem}.pl-500rem{padding-left:500rem}.pl-600rem{padding-left:600rem}.pl-700rem{padding-left:700rem}.pl-800rem{padding-left:800rem}.pl-1000rem{padding-left:1000rem}
+.pr-1rem{padding-right:1rem}.pr-2rem{padding-right:2rem}.pr-3rem{padding-right:3rem}.pr-4rem{padding-right:4rem}.pr-5rem{padding-right:5rem}.pr-6rem{padding-right:6rem}.pr-7rem{padding-right:7rem}.pr-8rem{padding-right:8rem}.pr-9rem{padding-right:9rem}.pr-10rem{padding-right:10rem}.pr-11rem{padding-right:11rem}.pr-12rem{padding-right:12rem}.pr-14rem{padding-right:14rem}.pr-15rem{padding-right:15rem}.pr-20rem{padding-right:20rem}.pr-25rem{padding-right:25rem}.pr-30rem{padding-right:30rem}.pr-35rem{padding-right:35rem}.pr-40rem{padding-right:40rem}.pr-45rem{padding-right:45rem}.pr-50rem{padding-right:50rem}.pr-55rem{padding-right:55rem}.pr-60rem{padding-right:60rem}.pr-65rem{padding-right:65rem}.pr-70rem{padding-right:70rem}.pr-75rem{padding-right:75rem}.pr-80rem{padding-right:80rem}.pr-85rem{padding-right:85rem}.pr-90rem{padding-right:90rem}.pr-95rem{padding-right:95rem}.pr-100rem{padding-right:100rem}.pr-110rem{padding-right:110rem}.pr-120rem{padding-right:120rem}.pr-130rem{padding-right:130rem}.pr-140rem{padding-right:140rem}.pr-150rem{padding-right:150rem}.pr-160rem{padding-right:160rem}.pr-170rem{padding-right:170rem}.pr-180rem{padding-right:180rem}.pr-190rem{padding-right:190rem}.pr-200rem{padding-right:200rem}.pr-300rem{padding-right:300rem}.pr-400rem{padding-right:400rem}.pr-500rem{padding-right:500rem}.pr-600rem{padding-right:600rem}.pr-700rem{padding-right:700rem}.pr-800rem{padding-right:800rem}.pr-1000rem{padding-right:1000rem}
+.padding-top-1rem{padding-top:1rem}.padding-top-2rem{padding-top:2rem}.padding-top-3rem{padding-top:3rem}.padding-top-4rem{padding-top:4rem}.padding-top-5rem{padding-top:5rem}.padding-top-6rem{padding-top:6rem}.padding-top-7rem{padding-top:7rem}.padding-top-8rem{padding-top:8rem}.padding-top-9rem{padding-top:9rem}.padding-top-10rem{padding-top:10rem}.padding-top-11rem{padding-top:11rem}.padding-top-12rem{padding-top:12rem}.padding-top-14rem{padding-top:14rem}.padding-top-15rem{padding-top:15rem}.padding-top-20rem{padding-top:20rem}.padding-top-25rem{padding-top:25rem}.padding-top-30rem{padding-top:30rem}.padding-top-35rem{padding-top:35rem}.padding-top-40rem{padding-top:40rem}.padding-top-45rem{padding-top:45rem}.padding-top-50rem{padding-top:50rem}.padding-top-55rem{padding-top:55rem}.padding-top-60rem{padding-top:60rem}.padding-top-65rem{padding-top:65rem}.padding-top-70rem{padding-top:70rem}.padding-top-75rem{padding-top:75rem}.padding-top-80rem{padding-top:80rem}.padding-top-85rem{padding-top:85rem}.padding-top-90rem{padding-top:90rem}.padding-top-95rem{padding-top:95rem}.padding-top-100rem{padding-top:100rem}.padding-top-110rem{padding-top:110rem}.padding-top-120rem{padding-top:120rem}.padding-top-130rem{padding-top:130rem}.padding-top-140rem{padding-top:140rem}.padding-top-150rem{padding-top:150rem}.padding-top-160rem{padding-top:160rem}.padding-top-170rem{padding-top:170rem}.padding-top-180rem{padding-top:180rem}.padding-top-190rem{padding-top:190rem}.padding-top-200rem{padding-top:200rem}.padding-top-300rem{padding-top:300rem}.padding-top-400rem{padding-top:400rem}.padding-top-500rem{padding-top:500rem}.padding-top-600rem{padding-top:600rem}.padding-top-700rem{padding-top:700rem}.padding-top-800rem{padding-top:800rem}.padding-top-1000rem{padding-top:1000rem}
+.padding-bottom-1rem{padding-bottom:1rem}.padding-bottom-2rem{padding-bottom:2rem}.padding-bottom-3rem{padding-bottom:3rem}.padding-bottom-4rem{padding-bottom:4rem}.padding-bottom-5rem{padding-bottom:5rem}.padding-bottom-6rem{padding-bottom:6rem}.padding-bottom-7rem{padding-bottom:7rem}.padding-bottom-8rem{padding-bottom:8rem}.padding-bottom-9rem{padding-bottom:9rem}.padding-bottom-10rem{padding-bottom:10rem}.padding-bottom-11rem{padding-bottom:11rem}.padding-bottom-12rem{padding-bottom:12rem}.padding-bottom-14rem{padding-bottom:14rem}.padding-bottom-15rem{padding-bottom:15rem}.padding-bottom-20rem{padding-bottom:20rem}.padding-bottom-25rem{padding-bottom:25rem}.padding-bottom-30rem{padding-bottom:30rem}.padding-bottom-35rem{padding-bottom:35rem}.padding-bottom-40rem{padding-bottom:40rem}.padding-bottom-45rem{padding-bottom:45rem}.padding-bottom-50rem{padding-bottom:50rem}.padding-bottom-55rem{padding-bottom:55rem}.padding-bottom-60rem{padding-bottom:60rem}.padding-bottom-65rem{padding-bottom:65rem}.padding-bottom-70rem{padding-bottom:70rem}.padding-bottom-75rem{padding-bottom:75rem}.padding-bottom-80rem{padding-bottom:80rem}.padding-bottom-85rem{padding-bottom:85rem}.padding-bottom-90rem{padding-bottom:90rem}.padding-bottom-95rem{padding-bottom:95rem}.padding-bottom-100rem{padding-bottom:100rem}.padding-bottom-110rem{padding-bottom:110rem}.padding-bottom-120rem{padding-bottom:120rem}.padding-bottom-130rem{padding-bottom:130rem}.padding-bottom-140rem{padding-bottom:140rem}.padding-bottom-150rem{padding-bottom:150rem}.padding-bottom-160rem{padding-bottom:160rem}.padding-bottom-170rem{padding-bottom:170rem}.padding-bottom-180rem{padding-bottom:180rem}.padding-bottom-190rem{padding-bottom:190rem}.padding-bottom-200rem{padding-bottom:200rem}.padding-bottom-300rem{padding-bottom:300rem}.padding-bottom-400rem{padding-bottom:400rem}.padding-bottom-500rem{padding-bottom:500rem}.padding-bottom-600rem{padding-bottom:600rem}.padding-bottom-700rem{padding-bottom:700rem}.padding-bottom-800rem{padding-bottom:800rem}.padding-bottom-1000rem{padding-bottom:1000rem}
+.padding-left-1rem{padding-left:1rem}.padding-left-2rem{padding-left:2rem}.padding-left-3rem{padding-left:3rem}.padding-left-4rem{padding-left:4rem}.padding-left-5rem{padding-left:5rem}.padding-left-6rem{padding-left:6rem}.padding-left-7rem{padding-left:7rem}.padding-left-8rem{padding-left:8rem}.padding-left-9rem{padding-left:9rem}.padding-left-10rem{padding-left:10rem}.padding-left-11rem{padding-left:11rem}.padding-left-12rem{padding-left:12rem}.padding-left-14rem{padding-left:14rem}.padding-left-15rem{padding-left:15rem}.padding-left-20rem{padding-left:20rem}.padding-left-25rem{padding-left:25rem}.padding-left-30rem{padding-left:30rem}.padding-left-35rem{padding-left:35rem}.padding-left-40rem{padding-left:40rem}.padding-left-45rem{padding-left:45rem}.padding-left-50rem{padding-left:50rem}.padding-left-55rem{padding-left:55rem}.padding-left-60rem{padding-left:60rem}.padding-left-65rem{padding-left:65rem}.padding-left-70rem{padding-left:70rem}.padding-left-75rem{padding-left:75rem}.padding-left-80rem{padding-left:80rem}.padding-left-85rem{padding-left:85rem}.padding-left-90rem{padding-left:90rem}.padding-left-95rem{padding-left:95rem}.padding-left-100rem{padding-left:100rem}.padding-left-110rem{padding-left:110rem}.padding-left-120rem{padding-left:120rem}.padding-left-130rem{padding-left:130rem}.padding-left-140rem{padding-left:140rem}.padding-left-150rem{padding-left:150rem}.padding-left-160rem{padding-left:160rem}.padding-left-170rem{padding-left:170rem}.padding-left-180rem{padding-left:180rem}.padding-left-190rem{padding-left:190rem}.padding-left-200rem{padding-left:200rem}.padding-left-300rem{padding-left:300rem}.padding-left-400rem{padding-left:400rem}.padding-left-500rem{padding-left:500rem}.padding-left-600rem{padding-left:600rem}.padding-left-700rem{padding-left:700rem}.padding-left-800rem{padding-left:800rem}.padding-left-1000rem{padding-left:1000rem}
+.padding-right-1rem{padding-right:1rem}.padding-right-2rem{padding-right:2rem}.padding-right-3rem{padding-right:3rem}.padding-right-4rem{padding-right:4rem}.padding-right-5rem{padding-right:5rem}.padding-right-6rem{padding-right:6rem}.padding-right-7rem{padding-right:7rem}.padding-right-8rem{padding-right:8rem}.padding-right-9rem{padding-right:9rem}.padding-right-10rem{padding-right:10rem}.padding-right-11rem{padding-right:11rem}.padding-right-12rem{padding-right:12rem}.padding-right-14rem{padding-right:14rem}.padding-right-15rem{padding-right:15rem}.padding-right-20rem{padding-right:20rem}.padding-right-25rem{padding-right:25rem}.padding-right-30rem{padding-right:30rem}.padding-right-35rem{padding-right:35rem}.padding-right-40rem{padding-right:40rem}.padding-right-45rem{padding-right:45rem}.padding-right-50rem{padding-right:50rem}.padding-right-55rem{padding-right:55rem}.padding-right-60rem{padding-right:60rem}.padding-right-65rem{padding-right:65rem}.padding-right-70rem{padding-right:70rem}.padding-right-75rem{padding-right:75rem}.padding-right-80rem{padding-right:80rem}.padding-right-85rem{padding-right:85rem}.padding-right-90rem{padding-right:90rem}.padding-right-95rem{padding-right:95rem}.padding-right-100rem{padding-right:100rem}.padding-right-110rem{padding-right:110rem}.padding-right-120rem{padding-right:120rem}.padding-right-130rem{padding-right:130rem}.padding-right-140rem{padding-right:140rem}.padding-right-150rem{padding-right:150rem}.padding-right-160rem{padding-right:160rem}.padding-right-170rem{padding-right:170rem}.padding-right-180rem{padding-right:180rem}.padding-right-190rem{padding-right:190rem}.padding-right-200rem{padding-right:200rem}.padding-right-300rem{padding-right:300rem}.padding-right-400rem{padding-right:400rem}.padding-right-500rem{padding-right:500rem}.padding-right-600rem{padding-right:600rem}.padding-right-700rem{padding-right:700rem}.padding-right-800rem{padding-right:800rem}.padding-right-1000rem{padding-right:1000rem}
+.mt-1{margin-top:1rem}.mt-2{margin-top:2rem}.mt-3{margin-top:3rem}.mt-4{margin-top:4rem}.mt-5{margin-top:5rem}.mt-6{margin-top:6rem}.mt-7{margin-top:7rem}.mt-8{margin-top:8rem}.mt-9{margin-top:9rem}.mt-10{margin-top:10rem}.mt-11{margin-top:11rem}.mt-12{margin-top:12rem}.mt-14{margin-top:14rem}.mt-15{margin-top:15rem}.mt-20{margin-top:20rem}.mt-25{margin-top:25rem}.mt-30{margin-top:30rem}.mt-35{margin-top:35rem}.mt-40{margin-top:40rem}.mt-45{margin-top:45rem}.mt-50{margin-top:50rem}.mt-55{margin-top:55rem}.mt-60{margin-top:60rem}.mt-65{margin-top:65rem}.mt-70{margin-top:70rem}.mt-75{margin-top:75rem}.mt-80{margin-top:80rem}.mt-85{margin-top:85rem}.mt-90{margin-top:90rem}.mt-95{margin-top:95rem}.mt-100{margin-top:100rem}.mt-110{margin-top:110rem}.mt-120{margin-top:120rem}.mt-130{margin-top:130rem}.mt-140{margin-top:140rem}.mt-150{margin-top:150rem}.mt-160{margin-top:160rem}.mt-170{margin-top:170rem}.mt-180{margin-top:180rem}.mt-190{margin-top:190rem}.mt-200{margin-top:200rem}.mt-300{margin-top:300rem}.mt-400{margin-top:400rem}.mt-500{margin-top:500rem}.mt-600{margin-top:600rem}.mt-700{margin-top:700rem}.mt-800{margin-top:800rem}.mt-1000{margin-top:1000rem}
+.mb-1{margin-bottom:1rem}.mb-2{margin-bottom:2rem}.mb-3{margin-bottom:3rem}.mb-4{margin-bottom:4rem}.mb-5{margin-bottom:5rem}.mb-6{margin-bottom:6rem}.mb-7{margin-bottom:7rem}.mb-8{margin-bottom:8rem}.mb-9{margin-bottom:9rem}.mb-10{margin-bottom:10rem}.mb-11{margin-bottom:11rem}.mb-12{margin-bottom:12rem}.mb-14{margin-bottom:14rem}.mb-15{margin-bottom:15rem}.mb-20{margin-bottom:20rem}.mb-25{margin-bottom:25rem}.mb-30{margin-bottom:30rem}.mb-35{margin-bottom:35rem}.mb-40{margin-bottom:40rem}.mb-45{margin-bottom:45rem}.mb-50{margin-bottom:50rem}.mb-55{margin-bottom:55rem}.mb-60{margin-bottom:60rem}.mb-65{margin-bottom:65rem}.mb-70{margin-bottom:70rem}.mb-75{margin-bottom:75rem}.mb-80{margin-bottom:80rem}.mb-85{margin-bottom:85rem}.mb-90{margin-bottom:90rem}.mb-95{margin-bottom:95rem}.mb-100{margin-bottom:100rem}.mb-110{margin-bottom:110rem}.mb-120{margin-bottom:120rem}.mb-130{margin-bottom:130rem}.mb-140{margin-bottom:140rem}.mb-150{margin-bottom:150rem}.mb-160{margin-bottom:160rem}.mb-170{margin-bottom:170rem}.mb-180{margin-bottom:180rem}.mb-190{margin-bottom:190rem}.mb-200{margin-bottom:200rem}.mb-300{margin-bottom:300rem}.mb-400{margin-bottom:400rem}.mb-500{margin-bottom:500rem}.mb-600{margin-bottom:600rem}.mb-700{margin-bottom:700rem}.mb-800{margin-bottom:800rem}.mb-1000{margin-bottom:1000rem}
+.ml-1{margin-left:1rem}.ml-2{margin-left:2rem}.ml-3{margin-left:3rem}.ml-4{margin-left:4rem}.ml-5{margin-left:5rem}.ml-6{margin-left:6rem}.ml-7{margin-left:7rem}.ml-8{margin-left:8rem}.ml-9{margin-left:9rem}.ml-10{margin-left:10rem}.ml-11{margin-left:11rem}.ml-12{margin-left:12rem}.ml-14{margin-left:14rem}.ml-15{margin-left:15rem}.ml-20{margin-left:20rem}.ml-25{margin-left:25rem}.ml-30{margin-left:30rem}.ml-35{margin-left:35rem}.ml-40{margin-left:40rem}.ml-45{margin-left:45rem}.ml-50{margin-left:50rem}.ml-55{margin-left:55rem}.ml-60{margin-left:60rem}.ml-65{margin-left:65rem}.ml-70{margin-left:70rem}.ml-75{margin-left:75rem}.ml-80{margin-left:80rem}.ml-85{margin-left:85rem}.ml-90{margin-left:90rem}.ml-95{margin-left:95rem}.ml-100{margin-left:100rem}.ml-110{margin-left:110rem}.ml-120{margin-left:120rem}.ml-130{margin-left:130rem}.ml-140{margin-left:140rem}.ml-150{margin-left:150rem}.ml-160{margin-left:160rem}.ml-170{margin-left:170rem}.ml-180{margin-left:180rem}.ml-190{margin-left:190rem}.ml-200{margin-left:200rem}.ml-300{margin-left:300rem}.ml-400{margin-left:400rem}.ml-500{margin-left:500rem}.ml-600{margin-left:600rem}.ml-700{margin-left:700rem}.ml-800{margin-left:800rem}.ml-1000{margin-left:1000rem}
+.mr-1{margin-right:1rem}.mr-2{margin-right:2rem}.mr-3{margin-right:3rem}.mr-4{margin-right:4rem}.mr-5{margin-right:5rem}.mr-6{margin-right:6rem}.mr-7{margin-right:7rem}.mr-8{margin-right:8rem}.mr-9{margin-right:9rem}.mr-10{margin-right:10rem}.mr-11{margin-right:11rem}.mr-12{margin-right:12rem}.mr-14{margin-right:14rem}.mr-15{margin-right:15rem}.mr-20{margin-right:20rem}.mr-25{margin-right:25rem}.mr-30{margin-right:30rem}.mr-35{margin-right:35rem}.mr-40{margin-right:40rem}.mr-45{margin-right:45rem}.mr-50{margin-right:50rem}.mr-55{margin-right:55rem}.mr-60{margin-right:60rem}.mr-65{margin-right:65rem}.mr-70{margin-right:70rem}.mr-75{margin-right:75rem}.mr-80{margin-right:80rem}.mr-85{margin-right:85rem}.mr-90{margin-right:90rem}.mr-95{margin-right:95rem}.mr-100{margin-right:100rem}.mr-110{margin-right:110rem}.mr-120{margin-right:120rem}.mr-130{margin-right:130rem}.mr-140{margin-right:140rem}.mr-150{margin-right:150rem}.mr-160{margin-right:160rem}.mr-170{margin-right:170rem}.mr-180{margin-right:180rem}.mr-190{margin-right:190rem}.mr-200{margin-right:200rem}.mr-300{margin-right:300rem}.mr-400{margin-right:400rem}.mr-500{margin-right:500rem}.mr-600{margin-right:600rem}.mr-700{margin-right:700rem}.mr-800{margin-right:800rem}.mr-1000{margin-right:1000rem}
+.margin-top-1{margin-top:1rem}.margin-top-2{margin-top:2rem}.margin-top-3{margin-top:3rem}.margin-top-4{margin-top:4rem}.margin-top-5{margin-top:5rem}.margin-top-6{margin-top:6rem}.margin-top-7{margin-top:7rem}.margin-top-8{margin-top:8rem}.margin-top-9{margin-top:9rem}.margin-top-10{margin-top:10rem}.margin-top-11{margin-top:11rem}.margin-top-12{margin-top:12rem}.margin-top-14{margin-top:14rem}.margin-top-15{margin-top:15rem}.margin-top-20{margin-top:20rem}.margin-top-25{margin-top:25rem}.margin-top-30{margin-top:30rem}.margin-top-35{margin-top:35rem}.margin-top-40{margin-top:40rem}.margin-top-45{margin-top:45rem}.margin-top-50{margin-top:50rem}.margin-top-55{margin-top:55rem}.margin-top-60{margin-top:60rem}.margin-top-65{margin-top:65rem}.margin-top-70{margin-top:70rem}.margin-top-75{margin-top:75rem}.margin-top-80{margin-top:80rem}.margin-top-85{margin-top:85rem}.margin-top-90{margin-top:90rem}.margin-top-95{margin-top:95rem}.margin-top-100{margin-top:100rem}.margin-top-110{margin-top:110rem}.margin-top-120{margin-top:120rem}.margin-top-130{margin-top:130rem}.margin-top-140{margin-top:140rem}.margin-top-150{margin-top:150rem}.margin-top-160{margin-top:160rem}.margin-top-170{margin-top:170rem}.margin-top-180{margin-top:180rem}.margin-top-190{margin-top:190rem}.margin-top-200{margin-top:200rem}.margin-top-300{margin-top:300rem}.margin-top-400{margin-top:400rem}.margin-top-500{margin-top:500rem}.margin-top-600{margin-top:600rem}.margin-top-700{margin-top:700rem}.margin-top-800{margin-top:800rem}.margin-top-1000{margin-top:1000rem}
+.margin-bottom-1{margin-bottom:1rem}.margin-bottom-2{margin-bottom:2rem}.margin-bottom-3{margin-bottom:3rem}.margin-bottom-4{margin-bottom:4rem}.margin-bottom-5{margin-bottom:5rem}.margin-bottom-6{margin-bottom:6rem}.margin-bottom-7{margin-bottom:7rem}.margin-bottom-8{margin-bottom:8rem}.margin-bottom-9{margin-bottom:9rem}.margin-bottom-10{margin-bottom:10rem}.margin-bottom-11{margin-bottom:11rem}.margin-bottom-12{margin-bottom:12rem}.margin-bottom-14{margin-bottom:14rem}.margin-bottom-15{margin-bottom:15rem}.margin-bottom-20{margin-bottom:20rem}.margin-bottom-25{margin-bottom:25rem}.margin-bottom-30{margin-bottom:30rem}.margin-bottom-35{margin-bottom:35rem}.margin-bottom-40{margin-bottom:40rem}.margin-bottom-45{margin-bottom:45rem}.margin-bottom-50{margin-bottom:50rem}.margin-bottom-55{margin-bottom:55rem}.margin-bottom-60{margin-bottom:60rem}.margin-bottom-65{margin-bottom:65rem}.margin-bottom-70{margin-bottom:70rem}.margin-bottom-75{margin-bottom:75rem}.margin-bottom-80{margin-bottom:80rem}.margin-bottom-85{margin-bottom:85rem}.margin-bottom-90{margin-bottom:90rem}.margin-bottom-95{margin-bottom:95rem}.margin-bottom-100{margin-bottom:100rem}.margin-bottom-110{margin-bottom:110rem}.margin-bottom-120{margin-bottom:120rem}.margin-bottom-130{margin-bottom:130rem}.margin-bottom-140{margin-bottom:140rem}.margin-bottom-150{margin-bottom:150rem}.margin-bottom-160{margin-bottom:160rem}.margin-bottom-170{margin-bottom:170rem}.margin-bottom-180{margin-bottom:180rem}.margin-bottom-190{margin-bottom:190rem}.margin-bottom-200{margin-bottom:200rem}.margin-bottom-300{margin-bottom:300rem}.margin-bottom-400{margin-bottom:400rem}.margin-bottom-500{margin-bottom:500rem}.margin-bottom-600{margin-bottom:600rem}.margin-bottom-700{margin-bottom:700rem}.margin-bottom-800{margin-bottom:800rem}.margin-bottom-1000{margin-bottom:1000rem}
+.margin-left-1{margin-left:1rem}.margin-left-2{margin-left:2rem}.margin-left-3{margin-left:3rem}.margin-left-4{margin-left:4rem}.margin-left-5{margin-left:5rem}.margin-left-6{margin-left:6rem}.margin-left-7{margin-left:7rem}.margin-left-8{margin-left:8rem}.margin-left-9{margin-left:9rem}.margin-left-10{margin-left:10rem}.margin-left-11{margin-left:11rem}.margin-left-12{margin-left:12rem}.margin-left-14{margin-left:14rem}.margin-left-15{margin-left:15rem}.margin-left-20{margin-left:20rem}.margin-left-25{margin-left:25rem}.margin-left-30{margin-left:30rem}.margin-left-35{margin-left:35rem}.margin-left-40{margin-left:40rem}.margin-left-45{margin-left:45rem}.margin-left-50{margin-left:50rem}.margin-left-55{margin-left:55rem}.margin-left-60{margin-left:60rem}.margin-left-65{margin-left:65rem}.margin-left-70{margin-left:70rem}.margin-left-75{margin-left:75rem}.margin-left-80{margin-left:80rem}.margin-left-85{margin-left:85rem}.margin-left-90{margin-left:90rem}.margin-left-95{margin-left:95rem}.margin-left-100{margin-left:100rem}.margin-left-110{margin-left:110rem}.margin-left-120{margin-left:120rem}.margin-left-130{margin-left:130rem}.margin-left-140{margin-left:140rem}.margin-left-150{margin-left:150rem}.margin-left-160{margin-left:160rem}.margin-left-170{margin-left:170rem}.margin-left-180{margin-left:180rem}.margin-left-190{margin-left:190rem}.margin-left-200{margin-left:200rem}.margin-left-300{margin-left:300rem}.margin-left-400{margin-left:400rem}.margin-left-500{margin-left:500rem}.margin-left-600{margin-left:600rem}.margin-left-700{margin-left:700rem}.margin-left-800{margin-left:800rem}.margin-left-1000{margin-left:1000rem}
+.margin-right-1{margin-right:1rem}.margin-right-2{margin-right:2rem}.margin-right-3{margin-right:3rem}.margin-right-4{margin-right:4rem}.margin-right-5{margin-right:5rem}.margin-right-6{margin-right:6rem}.margin-right-7{margin-right:7rem}.margin-right-8{margin-right:8rem}.margin-right-9{margin-right:9rem}.margin-right-10{margin-right:10rem}.margin-right-11{margin-right:11rem}.margin-right-12{margin-right:12rem}.margin-right-14{margin-right:14rem}.margin-right-15{margin-right:15rem}.margin-right-20{margin-right:20rem}.margin-right-25{margin-right:25rem}.margin-right-30{margin-right:30rem}.margin-right-35{margin-right:35rem}.margin-right-40{margin-right:40rem}.margin-right-45{margin-right:45rem}.margin-right-50{margin-right:50rem}.margin-right-55{margin-right:55rem}.margin-right-60{margin-right:60rem}.margin-right-65{margin-right:65rem}.margin-right-70{margin-right:70rem}.margin-right-75{margin-right:75rem}.margin-right-80{margin-right:80rem}.margin-right-85{margin-right:85rem}.margin-right-90{margin-right:90rem}.margin-right-95{margin-right:95rem}.margin-right-100{margin-right:100rem}.margin-right-110{margin-right:110rem}.margin-right-120{margin-right:120rem}.margin-right-130{margin-right:130rem}.margin-right-140{margin-right:140rem}.margin-right-150{margin-right:150rem}.margin-right-160{margin-right:160rem}.margin-right-170{margin-right:170rem}.margin-right-180{margin-right:180rem}.margin-right-190{margin-right:190rem}.margin-right-200{margin-right:200rem}.margin-right-300{margin-right:300rem}.margin-right-400{margin-right:400rem}.margin-right-500{margin-right:500rem}.margin-right-600{margin-right:600rem}.margin-right-700{margin-right:700rem}.margin-right-800{margin-right:800rem}.margin-right-1000{margin-right:1000rem}
+.p-1px{padding:1px!important}.p-2px{padding:2px!important}.p-3px{padding:3px!important}.p-4px{padding:4px!important}.p-5px{padding:5px!important}.p-6px{padding:6px!important}.p-7px{padding:7px!important}.p-8px{padding:8px!important}.p-9px{padding:9px!important}.p-10px{padding:10px!important}.p-11px{padding:11px!important}.p-12px{padding:12px!important}.p-14px{padding:14px!important}.p-15px{padding:15px!important}.p-20px{padding:20px!important}.p-25px{padding:25px!important}.p-30px{padding:30px!important}.p-35px{padding:35px!important}.p-40px{padding:40px!important}.p-45px{padding:45px!important}.p-50px{padding:50px!important}.p-55px{padding:55px!important}.p-60px{padding:60px!important}.p-65px{padding:65px!important}.p-70px{padding:70px!important}.p-75px{padding:75px!important}.p-80px{padding:80px!important}.p-85px{padding:85px!important}.p-90px{padding:90px!important}.p-95px{padding:95px!important}.p-100px{padding:100px!important}.p-110px{padding:110px!important}.p-120px{padding:120px!important}.p-130px{padding:130px!important}.p-140px{padding:140px!important}.p-150px{padding:150px!important}.p-160px{padding:160px!important}.p-170px{padding:170px!important}.p-180px{padding:180px!important}.p-190px{padding:190px!important}.p-200px{padding:200px!important}.p-300px{padding:300px!important}.p-400px{padding:400px!important}.p-500px{padding:500px!important}.p-600px{padding:600px!important}.p-700px{padding:700px!important}.p-800px{padding:800px!important}.p-1000px{padding:1000px!important}
+.padding-1px{padding:1px!important}.padding-2px{padding:2px!important}.padding-3px{padding:3px!important}.padding-4px{padding:4px!important}.padding-5px{padding:5px!important}.padding-6px{padding:6px!important}.padding-7px{padding:7px!important}.padding-8px{padding:8px!important}.padding-9px{padding:9px!important}.padding-10px{padding:10px!important}.padding-11px{padding:11px!important}.padding-12px{padding:12px!important}.padding-14px{padding:14px!important}.padding-15px{padding:15px!important}.padding-20px{padding:20px!important}.padding-25px{padding:25px!important}.padding-30px{padding:30px!important}.padding-35px{padding:35px!important}.padding-40px{padding:40px!important}.padding-45px{padding:45px!important}.padding-50px{padding:50px!important}.padding-55px{padding:55px!important}.padding-60px{padding:60px!important}.padding-65px{padding:65px!important}.padding-70px{padding:70px!important}.padding-75px{padding:75px!important}.padding-80px{padding:80px!important}.padding-85px{padding:85px!important}.padding-90px{padding:90px!important}.padding-95px{padding:95px!important}.padding-100px{padding:100px!important}.padding-110px{padding:110px!important}.padding-120px{padding:120px!important}.padding-130px{padding:130px!important}.padding-140px{padding:140px!important}.padding-150px{padding:150px!important}.padding-160px{padding:160px!important}.padding-170px{padding:170px!important}.padding-180px{padding:180px!important}.padding-190px{padding:190px!important}.padding-200px{padding:200px!important}.padding-300px{padding:300px!important}.padding-400px{padding:400px!important}.padding-500px{padding:500px!important}.padding-600px{padding:600px!important}.padding-700px{padding:700px!important}.padding-800px{padding:800px!important}.padding-1000px{padding:1000px!important}
+.pt-1px{padding-top:1px}.pt-2px{padding-top:2px}.pt-3px{padding-top:3px}.pt-4px{padding-top:4px}.pt-5px{padding-top:5px}.pt-6px{padding-top:6px}.pt-7px{padding-top:7px}.pt-8px{padding-top:8px}.pt-9px{padding-top:9px}.pt-10px{padding-top:10px}.pt-11px{padding-top:11px}.pt-12px{padding-top:12px}.pt-14px{padding-top:14px}.pt-15px{padding-top:15px}.pt-20px{padding-top:20px}.pt-25px{padding-top:25px}.pt-30px{padding-top:30px}.pt-35px{padding-top:35px}.pt-40px{padding-top:40px}.pt-45px{padding-top:45px}.pt-50px{padding-top:50px}.pt-55px{padding-top:55px}.pt-60px{padding-top:60px}.pt-65px{padding-top:65px}.pt-70px{padding-top:70px}.pt-75px{padding-top:75px}.pt-80px{padding-top:80px}.pt-85px{padding-top:85px}.pt-90px{padding-top:90px}.pt-95px{padding-top:95px}.pt-100px{padding-top:100px}.pt-110px{padding-top:110px}.pt-120px{padding-top:120px}.pt-130px{padding-top:130px}.pt-140px{padding-top:140px}.pt-150px{padding-top:150px}.pt-160px{padding-top:160px}.pt-170px{padding-top:170px}.pt-180px{padding-top:180px}.pt-190px{padding-top:190px}.pt-200px{padding-top:200px}.pt-300px{padding-top:300px}.pt-400px{padding-top:400px}.pt-500px{padding-top:500px}.pt-600px{padding-top:600px}.pt-700px{padding-top:700px}.pt-800px{padding-top:800px}.pt-1000px{padding-top:1000px}
+.pb-1px{padding-bottom:1px}.pb-2px{padding-bottom:2px}.pb-3px{padding-bottom:3px}.pb-4px{padding-bottom:4px}.pb-5px{padding-bottom:5px}.pb-6px{padding-bottom:6px}.pb-7px{padding-bottom:7px}.pb-8px{padding-bottom:8px}.pb-9px{padding-bottom:9px}.pb-10px{padding-bottom:10px}.pb-11px{padding-bottom:11px}.pb-12px{padding-bottom:12px}.pb-14px{padding-bottom:14px}.pb-15px{padding-bottom:15px}.pb-20px{padding-bottom:20px}.pb-25px{padding-bottom:25px}.pb-30px{padding-bottom:30px}.pb-35px{padding-bottom:35px}.pb-40px{padding-bottom:40px}.pb-45px{padding-bottom:45px}.pb-50px{padding-bottom:50px}.pb-55px{padding-bottom:55px}.pb-60px{padding-bottom:60px}.pb-65px{padding-bottom:65px}.pb-70px{padding-bottom:70px}.pb-75px{padding-bottom:75px}.pb-80px{padding-bottom:80px}.pb-85px{padding-bottom:85px}.pb-90px{padding-bottom:90px}.pb-95px{padding-bottom:95px}.pb-100px{padding-bottom:100px}.pb-110px{padding-bottom:110px}.pb-120px{padding-bottom:120px}.pb-130px{padding-bottom:130px}.pb-140px{padding-bottom:140px}.pb-150px{padding-bottom:150px}.pb-160px{padding-bottom:160px}.pb-170px{padding-bottom:170px}.pb-180px{padding-bottom:180px}.pb-190px{padding-bottom:190px}.pb-200px{padding-bottom:200px}.pb-300px{padding-bottom:300px}.pb-400px{padding-bottom:400px}.pb-500px{padding-bottom:500px}.pb-600px{padding-bottom:600px}.pb-700px{padding-bottom:700px}.pb-800px{padding-bottom:800px}.pb-1000px{padding-bottom:1000px}
+.pl-1px{padding-left:1px}.pl-2px{padding-left:2px}.pl-3px{padding-left:3px}.pl-4px{padding-left:4px}.pl-5px{padding-left:5px}.pl-6px{padding-left:6px}.pl-7px{padding-left:7px}.pl-8px{padding-left:8px}.pl-9px{padding-left:9px}.pl-10px{padding-left:10px}.pl-11px{padding-left:11px}.pl-12px{padding-left:12px}.pl-14px{padding-left:14px}.pl-15px{padding-left:15px}.pl-20px{padding-left:20px}.pl-25px{padding-left:25px}.pl-30px{padding-left:30px}.pl-35px{padding-left:35px}.pl-40px{padding-left:40px}.pl-45px{padding-left:45px}.pl-50px{padding-left:50px}.pl-55px{padding-left:55px}.pl-60px{padding-left:60px}.pl-65px{padding-left:65px}.pl-70px{padding-left:70px}.pl-75px{padding-left:75px}.pl-80px{padding-left:80px}.pl-85px{padding-left:85px}.pl-90px{padding-left:90px}.pl-95px{padding-left:95px}.pl-100px{padding-left:100px}.pl-110px{padding-left:110px}.pl-120px{padding-left:120px}.pl-130px{padding-left:130px}.pl-140px{padding-left:140px}.pl-150px{padding-left:150px}.pl-160px{padding-left:160px}.pl-170px{padding-left:170px}.pl-180px{padding-left:180px}.pl-190px{padding-left:190px}.pl-200px{padding-left:200px}.pl-300px{padding-left:300px}.pl-400px{padding-left:400px}.pl-500px{padding-left:500px}.pl-600px{padding-left:600px}.pl-700px{padding-left:700px}.pl-800px{padding-left:800px}.pl-1000px{padding-left:1000px}
+.pr-1px{padding-right:1px}.pr-2px{padding-right:2px}.pr-3px{padding-right:3px}.pr-4px{padding-right:4px}.pr-5px{padding-right:5px}.pr-6px{padding-right:6px}.pr-7px{padding-right:7px}.pr-8px{padding-right:8px}.pr-9px{padding-right:9px}.pr-10px{padding-right:10px}.pr-11px{padding-right:11px}.pr-12px{padding-right:12px}.pr-14px{padding-right:14px}.pr-15px{padding-right:15px}.pr-20px{padding-right:20px}.pr-25px{padding-right:25px}.pr-30px{padding-right:30px}.pr-35px{padding-right:35px}.pr-40px{padding-right:40px}.pr-45px{padding-right:45px}.pr-50px{padding-right:50px}.pr-55px{padding-right:55px}.pr-60px{padding-right:60px}.pr-65px{padding-right:65px}.pr-70px{padding-right:70px}.pr-75px{padding-right:75px}.pr-80px{padding-right:80px}.pr-85px{padding-right:85px}.pr-90px{padding-right:90px}.pr-95px{padding-right:95px}.pr-100px{padding-right:100px}.pr-110px{padding-right:110px}.pr-120px{padding-right:120px}.pr-130px{padding-right:130px}.pr-140px{padding-right:140px}.pr-150px{padding-right:150px}.pr-160px{padding-right:160px}.pr-170px{padding-right:170px}.pr-180px{padding-right:180px}.pr-190px{padding-right:190px}.pr-200px{padding-right:200px}.pr-300px{padding-right:300px}.pr-400px{padding-right:400px}.pr-500px{padding-right:500px}.pr-600px{padding-right:600px}.pr-700px{padding-right:700px}.pr-800px{padding-right:800px}.pr-1000px{padding-right:1000px}
+.padding-top-1px{padding-top:1px}.padding-top-2px{padding-top:2px}.padding-top-3px{padding-top:3px}.padding-top-4px{padding-top:4px}.padding-top-5px{padding-top:5px}.padding-top-6px{padding-top:6px}.padding-top-7px{padding-top:7px}.padding-top-8px{padding-top:8px}.padding-top-9px{padding-top:9px}.padding-top-10px{padding-top:10px}.padding-top-11px{padding-top:11px}.padding-top-12px{padding-top:12px}.padding-top-14px{padding-top:14px}.padding-top-15px{padding-top:15px}.padding-top-20px{padding-top:20px}.padding-top-25px{padding-top:25px}.padding-top-30px{padding-top:30px}.padding-top-35px{padding-top:35px}.padding-top-40px{padding-top:40px}.padding-top-45px{padding-top:45px}.padding-top-50px{padding-top:50px}.padding-top-55px{padding-top:55px}.padding-top-60px{padding-top:60px}.padding-top-65px{padding-top:65px}.padding-top-70px{padding-top:70px}.padding-top-75px{padding-top:75px}.padding-top-80px{padding-top:80px}.padding-top-85px{padding-top:85px}.padding-top-90px{padding-top:90px}.padding-top-95px{padding-top:95px}.padding-top-100px{padding-top:100px}.padding-top-110px{padding-top:110px}.padding-top-120px{padding-top:120px}.padding-top-130px{padding-top:130px}.padding-top-140px{padding-top:140px}.padding-top-150px{padding-top:150px}.padding-top-160px{padding-top:160px}.padding-top-170px{padding-top:170px}.padding-top-180px{padding-top:180px}.padding-top-190px{padding-top:190px}.padding-top-200px{padding-top:200px}.padding-top-300px{padding-top:300px}.padding-top-400px{padding-top:400px}.padding-top-500px{padding-top:500px}.padding-top-600px{padding-top:600px}.padding-top-700px{padding-top:700px}.padding-top-800px{padding-top:800px}.padding-top-1000px{padding-top:1000px}
+.padding-bottom-1px{padding-bottom:1px}.padding-bottom-2px{padding-bottom:2px}.padding-bottom-3px{padding-bottom:3px}.padding-bottom-4px{padding-bottom:4px}.padding-bottom-5px{padding-bottom:5px}.padding-bottom-6px{padding-bottom:6px}.padding-bottom-7px{padding-bottom:7px}.padding-bottom-8px{padding-bottom:8px}.padding-bottom-9px{padding-bottom:9px}.padding-bottom-10px{padding-bottom:10px}.padding-bottom-11px{padding-bottom:11px}.padding-bottom-12px{padding-bottom:12px}.padding-bottom-14px{padding-bottom:14px}.padding-bottom-15px{padding-bottom:15px}.padding-bottom-20px{padding-bottom:20px}.padding-bottom-25px{padding-bottom:25px}.padding-bottom-30px{padding-bottom:30px}.padding-bottom-35px{padding-bottom:35px}.padding-bottom-40px{padding-bottom:40px}.padding-bottom-45px{padding-bottom:45px}.padding-bottom-50px{padding-bottom:50px}.padding-bottom-55px{padding-bottom:55px}.padding-bottom-60px{padding-bottom:60px}.padding-bottom-65px{padding-bottom:65px}.padding-bottom-70px{padding-bottom:70px}.padding-bottom-75px{padding-bottom:75px}.padding-bottom-80px{padding-bottom:80px}.padding-bottom-85px{padding-bottom:85px}.padding-bottom-90px{padding-bottom:90px}.padding-bottom-95px{padding-bottom:95px}.padding-bottom-100px{padding-bottom:100px}.padding-bottom-110px{padding-bottom:110px}.padding-bottom-120px{padding-bottom:120px}.padding-bottom-130px{padding-bottom:130px}.padding-bottom-140px{padding-bottom:140px}.padding-bottom-150px{padding-bottom:150px}.padding-bottom-160px{padding-bottom:160px}.padding-bottom-170px{padding-bottom:170px}.padding-bottom-180px{padding-bottom:180px}.padding-bottom-190px{padding-bottom:190px}.padding-bottom-200px{padding-bottom:200px}.padding-bottom-300px{padding-bottom:300px}.padding-bottom-400px{padding-bottom:400px}.padding-bottom-500px{padding-bottom:500px}.padding-bottom-600px{padding-bottom:600px}.padding-bottom-700px{padding-bottom:700px}.padding-bottom-800px{padding-bottom:800px}.padding-bottom-1000px{padding-bottom:1000px}
+.padding-left-1px{padding-left:1px}.padding-left-2px{padding-left:2px}.padding-left-3px{padding-left:3px}.padding-left-4px{padding-left:4px}.padding-left-5px{padding-left:5px}.padding-left-6px{padding-left:6px}.padding-left-7px{padding-left:7px}.padding-left-8px{padding-left:8px}.padding-left-9px{padding-left:9px}.padding-left-10px{padding-left:10px}.padding-left-11px{padding-left:11px}.padding-left-12px{padding-left:12px}.padding-left-14px{padding-left:14px}.padding-left-15px{padding-left:15px}.padding-left-20px{padding-left:20px}.padding-left-25px{padding-left:25px}.padding-left-30px{padding-left:30px}.padding-left-35px{padding-left:35px}.padding-left-40px{padding-left:40px}.padding-left-45px{padding-left:45px}.padding-left-50px{padding-left:50px}.padding-left-55px{padding-left:55px}.padding-left-60px{padding-left:60px}.padding-left-65px{padding-left:65px}.padding-left-70px{padding-left:70px}.padding-left-75px{padding-left:75px}.padding-left-80px{padding-left:80px}.padding-left-85px{padding-left:85px}.padding-left-90px{padding-left:90px}.padding-left-95px{padding-left:95px}.padding-left-100px{padding-left:100px}.padding-left-110px{padding-left:110px}.padding-left-120px{padding-left:120px}.padding-left-130px{padding-left:130px}.padding-left-140px{padding-left:140px}.padding-left-150px{padding-left:150px}.padding-left-160px{padding-left:160px}.padding-left-170px{padding-left:170px}.padding-left-180px{padding-left:180px}.padding-left-190px{padding-left:190px}.padding-left-200px{padding-left:200px}.padding-left-300px{padding-left:300px}.padding-left-400px{padding-left:400px}.padding-left-500px{padding-left:500px}.padding-left-600px{padding-left:600px}.padding-left-700px{padding-left:700px}.padding-left-800px{padding-left:800px}.padding-left-1000px{padding-left:1000px}
+.padding-right-1px{padding-right:1px}.padding-right-2px{padding-right:2px}.padding-right-3px{padding-right:3px}.padding-right-4px{padding-right:4px}.padding-right-5px{padding-right:5px}.padding-right-6px{padding-right:6px}.padding-right-7px{padding-right:7px}.padding-right-8px{padding-right:8px}.padding-right-9px{padding-right:9px}.padding-right-10px{padding-right:10px}.padding-right-11px{padding-right:11px}.padding-right-12px{padding-right:12px}.padding-right-14px{padding-right:14px}.padding-right-15px{padding-right:15px}.padding-right-20px{padding-right:20px}.padding-right-25px{padding-right:25px}.padding-right-30px{padding-right:30px}.padding-right-35px{padding-right:35px}.padding-right-40px{padding-right:40px}.padding-right-45px{padding-right:45px}.padding-right-50px{padding-right:50px}.padding-right-55px{padding-right:55px}.padding-right-60px{padding-right:60px}.padding-right-65px{padding-right:65px}.padding-right-70px{padding-right:70px}.padding-right-75px{padding-right:75px}.padding-right-80px{padding-right:80px}.padding-right-85px{padding-right:85px}.padding-right-90px{padding-right:90px}.padding-right-95px{padding-right:95px}.padding-right-100px{padding-right:100px}.padding-right-110px{padding-right:110px}.padding-right-120px{padding-right:120px}.padding-right-130px{padding-right:130px}.padding-right-140px{padding-right:140px}.padding-right-150px{padding-right:150px}.padding-right-160px{padding-right:160px}.padding-right-170px{padding-right:170px}.padding-right-180px{padding-right:180px}.padding-right-190px{padding-right:190px}.padding-right-200px{padding-right:200px}.padding-right-300px{padding-right:300px}.padding-right-400px{padding-right:400px}.padding-right-500px{padding-right:500px}.padding-right-600px{padding-right:600px}.padding-right-700px{padding-right:700px}.padding-right-800px{padding-right:800px}.padding-right-1000px{padding-right:1000px}
+.mt-1px{margin-top:1px}.mt-2px{margin-top:2px}.mt-3px{margin-top:3px}.mt-4px{margin-top:4px}.mt-5px{margin-top:5px}.mt-6px{margin-top:6px}.mt-7px{margin-top:7px}.mt-8px{margin-top:8px}.mt-9px{margin-top:9px}.mt-10px{margin-top:10px}.mt-11px{margin-top:11px}.mt-12px{margin-top:12px}.mt-14px{margin-top:14px}.mt-15px{margin-top:15px}.mt-20px{margin-top:20px}.mt-25px{margin-top:25px}.mt-30px{margin-top:30px}.mt-35px{margin-top:35px}.mt-40px{margin-top:40px}.mt-45px{margin-top:45px}.mt-50px{margin-top:50px}.mt-55px{margin-top:55px}.mt-60px{margin-top:60px}.mt-65px{margin-top:65px}.mt-70px{margin-top:70px}.mt-75px{margin-top:75px}.mt-80px{margin-top:80px}.mt-85px{margin-top:85px}.mt-90px{margin-top:90px}.mt-95px{margin-top:95px}.mt-100px{margin-top:100px}.mt-110px{margin-top:110px}.mt-120px{margin-top:120px}.mt-130px{margin-top:130px}.mt-140px{margin-top:140px}.mt-150px{margin-top:150px}.mt-160px{margin-top:160px}.mt-170px{margin-top:170px}.mt-180px{margin-top:180px}.mt-190px{margin-top:190px}.mt-200px{margin-top:200px}.mt-300px{margin-top:300px}.mt-400px{margin-top:400px}.mt-500px{margin-top:500px}.mt-600px{margin-top:600px}.mt-700px{margin-top:700px}.mt-800px{margin-top:800px}.mt-1000px{margin-top:1000px}
+.mb-1px{margin-bottom:1px}.mb-2px{margin-bottom:2px}.mb-3px{margin-bottom:3px}.mb-4px{margin-bottom:4px}.mb-5px{margin-bottom:5px}.mb-6px{margin-bottom:6px}.mb-7px{margin-bottom:7px}.mb-8px{margin-bottom:8px}.mb-9px{margin-bottom:9px}.mb-10px{margin-bottom:10px}.mb-11px{margin-bottom:11px}.mb-12px{margin-bottom:12px}.mb-14px{margin-bottom:14px}.mb-15px{margin-bottom:15px}.mb-20px{margin-bottom:20px}.mb-25px{margin-bottom:25px}.mb-30px{margin-bottom:30px}.mb-35px{margin-bottom:35px}.mb-40px{margin-bottom:40px}.mb-45px{margin-bottom:45px}.mb-50px{margin-bottom:50px}.mb-55px{margin-bottom:55px}.mb-60px{margin-bottom:60px}.mb-65px{margin-bottom:65px}.mb-70px{margin-bottom:70px}.mb-75px{margin-bottom:75px}.mb-80px{margin-bottom:80px}.mb-85px{margin-bottom:85px}.mb-90px{margin-bottom:90px}.mb-95px{margin-bottom:95px}.mb-100px{margin-bottom:100px}.mb-110px{margin-bottom:110px}.mb-120px{margin-bottom:120px}.mb-130px{margin-bottom:130px}.mb-140px{margin-bottom:140px}.mb-150px{margin-bottom:150px}.mb-160px{margin-bottom:160px}.mb-170px{margin-bottom:170px}.mb-180px{margin-bottom:180px}.mb-190px{margin-bottom:190px}.mb-200px{margin-bottom:200px}.mb-300px{margin-bottom:300px}.mb-400px{margin-bottom:400px}.mb-500px{margin-bottom:500px}.mb-600px{margin-bottom:600px}.mb-700px{margin-bottom:700px}.mb-800px{margin-bottom:800px}.mb-1000px{margin-bottom:1000px}
+.ml-1px{margin-left:1px}.ml-2px{margin-left:2px}.ml-3px{margin-left:3px}.ml-4px{margin-left:4px}.ml-5px{margin-left:5px}.ml-6px{margin-left:6px}.ml-7px{margin-left:7px}.ml-8px{margin-left:8px}.ml-9px{margin-left:9px}.ml-10px{margin-left:10px}.ml-11px{margin-left:11px}.ml-12px{margin-left:12px}.ml-14px{margin-left:14px}.ml-15px{margin-left:15px}.ml-20px{margin-left:20px}.ml-25px{margin-left:25px}.ml-30px{margin-left:30px}.ml-35px{margin-left:35px}.ml-40px{margin-left:40px}.ml-45px{margin-left:45px}.ml-50px{margin-left:50px}.ml-55px{margin-left:55px}.ml-60px{margin-left:60px}.ml-65px{margin-left:65px}.ml-70px{margin-left:70px}.ml-75px{margin-left:75px}.ml-80px{margin-left:80px}.ml-85px{margin-left:85px}.ml-90px{margin-left:90px}.ml-95px{margin-left:95px}.ml-100px{margin-left:100px}.ml-110px{margin-left:110px}.ml-120px{margin-left:120px}.ml-130px{margin-left:130px}.ml-140px{margin-left:140px}.ml-150px{margin-left:150px}.ml-160px{margin-left:160px}.ml-170px{margin-left:170px}.ml-180px{margin-left:180px}.ml-190px{margin-left:190px}.ml-200px{margin-left:200px}.ml-300px{margin-left:300px}.ml-400px{margin-left:400px}.ml-500px{margin-left:500px}.ml-600px{margin-left:600px}.ml-700px{margin-left:700px}.ml-800px{margin-left:800px}.ml-1000px{margin-left:1000px}
+.mr-1px{margin-right:1px}.mr-2px{margin-right:2px}.mr-3px{margin-right:3px}.mr-4px{margin-right:4px}.mr-5px{margin-right:5px}.mr-6px{margin-right:6px}.mr-7px{margin-right:7px}.mr-8px{margin-right:8px}.mr-9px{margin-right:9px}.mr-10px{margin-right:10px}.mr-11px{margin-right:11px}.mr-12px{margin-right:12px}.mr-14px{margin-right:14px}.mr-15px{margin-right:15px}.mr-20px{margin-right:20px}.mr-25px{margin-right:25px}.mr-30px{margin-right:30px}.mr-35px{margin-right:35px}.mr-40px{margin-right:40px}.mr-45px{margin-right:45px}.mr-50px{margin-right:50px}.mr-55px{margin-right:55px}.mr-60px{margin-right:60px}.mr-65px{margin-right:65px}.mr-70px{margin-right:70px}.mr-75px{margin-right:75px}.mr-80px{margin-right:80px}.mr-85px{margin-right:85px}.mr-90px{margin-right:90px}.mr-95px{margin-right:95px}.mr-100px{margin-right:100px}.mr-110px{margin-right:110px}.mr-120px{margin-right:120px}.mr-130px{margin-right:130px}.mr-140px{margin-right:140px}.mr-150px{margin-right:150px}.mr-160px{margin-right:160px}.mr-170px{margin-right:170px}.mr-180px{margin-right:180px}.mr-190px{margin-right:190px}.mr-200px{margin-right:200px}.mr-300px{margin-right:300px}.mr-400px{margin-right:400px}.mr-500px{margin-right:500px}.mr-600px{margin-right:600px}.mr-700px{margin-right:700px}.mr-800px{margin-right:800px}.mr-1000px{margin-right:1000px}
+.margin-bottom-1px{margin-top:1px}.margin-bottom-2px{margin-top:2px}.margin-bottom-3px{margin-top:3px}.margin-bottom-4px{margin-top:4px}.margin-bottom-5px{margin-top:5px}.margin-bottom-6px{margin-top:6px}.margin-bottom-7px{margin-top:7px}.margin-bottom-8px{margin-top:8px}.margin-bottom-9px{margin-top:9px}.margin-bottom-10px{margin-top:10px}.margin-bottom-11px{margin-top:11px}.margin-bottom-12px{margin-top:12px}.margin-bottom-14px{margin-top:14px}.margin-bottom-15px{margin-top:15px}.margin-bottom-20px{margin-top:20px}.margin-bottom-25px{margin-top:25px}.margin-bottom-30px{margin-top:30px}.margin-bottom-35px{margin-top:35px}.margin-bottom-40px{margin-top:40px}.margin-bottom-45px{margin-top:45px}.margin-bottom-50px{margin-top:50px}.margin-bottom-55px{margin-top:55px}.margin-bottom-60px{margin-top:60px}.margin-bottom-65px{margin-top:65px}.margin-bottom-70px{margin-top:70px}.margin-bottom-75px{margin-top:75px}.margin-bottom-80px{margin-top:80px}.margin-bottom-85px{margin-top:85px}.margin-bottom-90px{margin-top:90px}.margin-bottom-95px{margin-top:95px}.margin-bottom-100px{margin-top:100px}.margin-bottom-110px{margin-top:110px}.margin-bottom-120px{margin-top:120px}.margin-bottom-130px{margin-top:130px}.margin-bottom-140px{margin-top:140px}.margin-bottom-150px{margin-top:150px}.margin-bottom-160px{margin-top:160px}.margin-bottom-170px{margin-top:170px}.margin-bottom-180px{margin-top:180px}.margin-bottom-190px{margin-top:190px}.margin-bottom-200px{margin-top:200px}.margin-bottom-300px{margin-top:300px}.margin-bottom-400px{margin-top:400px}.margin-bottom-500px{margin-top:500px}.margin-bottom-600px{margin-top:600px}.margin-bottom-700px{margin-top:700px}.margin-bottom-800px{margin-top:800px}.margin-bottom-1000px{margin-top:1000px}
+.margin-bottom-1px{margin-bottom:1px}.margin-bottom-2px{margin-bottom:2px}.margin-bottom-3px{margin-bottom:3px}.margin-bottom-4px{margin-bottom:4px}.margin-bottom-5px{margin-bottom:5px}.margin-bottom-6px{margin-bottom:6px}.margin-bottom-7px{margin-bottom:7px}.margin-bottom-8px{margin-bottom:8px}.margin-bottom-9px{margin-bottom:9px}.margin-bottom-10px{margin-bottom:10px}.margin-bottom-11px{margin-bottom:11px}.margin-bottom-12px{margin-bottom:12px}.margin-bottom-14px{margin-bottom:14px}.margin-bottom-15px{margin-bottom:15px}.margin-bottom-20px{margin-bottom:20px}.margin-bottom-25px{margin-bottom:25px}.margin-bottom-30px{margin-bottom:30px}.margin-bottom-35px{margin-bottom:35px}.margin-bottom-40px{margin-bottom:40px}.margin-bottom-45px{margin-bottom:45px}.margin-bottom-50px{margin-bottom:50px}.margin-bottom-55px{margin-bottom:55px}.margin-bottom-60px{margin-bottom:60px}.margin-bottom-65px{margin-bottom:65px}.margin-bottom-70px{margin-bottom:70px}.margin-bottom-75px{margin-bottom:75px}.margin-bottom-80px{margin-bottom:80px}.margin-bottom-85px{margin-bottom:85px}.margin-bottom-90px{margin-bottom:90px}.margin-bottom-95px{margin-bottom:95px}.margin-bottom-100px{margin-bottom:100px}.margin-bottom-110px{margin-bottom:110px}.margin-bottom-120px{margin-bottom:120px}.margin-bottom-130px{margin-bottom:130px}.margin-bottom-140px{margin-bottom:140px}.margin-bottom-150px{margin-bottom:150px}.margin-bottom-160px{margin-bottom:160px}.margin-bottom-170px{margin-bottom:170px}.margin-bottom-180px{margin-bottom:180px}.margin-bottom-190px{margin-bottom:190px}.margin-bottom-200px{margin-bottom:200px}.margin-bottom-300px{margin-bottom:300px}.margin-bottom-400px{margin-bottom:400px}.margin-bottom-500px{margin-bottom:500px}.margin-bottom-600px{margin-bottom:600px}.margin-bottom-700px{margin-bottom:700px}.margin-bottom-800px{margin-bottom:800px}.margin-bottom-1000px{margin-bottom:1000px}
+.margin-left-1px{margin-left:1px}.margin-left-2px{margin-left:2px}.margin-left-3px{margin-left:3px}.margin-left-4px{margin-left:4px}.margin-left-5px{margin-left:5px}.margin-left-6px{margin-left:6px}.margin-left-7px{margin-left:7px}.margin-left-8px{margin-left:8px}.margin-left-9px{margin-left:9px}.margin-left-10px{margin-left:10px}.margin-left-11px{margin-left:11px}.margin-left-12px{margin-left:12px}.margin-left-14px{margin-left:14px}.margin-left-15px{margin-left:15px}.margin-left-20px{margin-left:20px}.margin-left-25px{margin-left:25px}.margin-left-30px{margin-left:30px}.margin-left-35px{margin-left:35px}.margin-left-40px{margin-left:40px}.margin-left-45px{margin-left:45px}.margin-left-50px{margin-left:50px}.margin-left-55px{margin-left:55px}.margin-left-60px{margin-left:60px}.margin-left-65px{margin-left:65px}.margin-left-70px{margin-left:70px}.margin-left-75px{margin-left:75px}.margin-left-80px{margin-left:80px}.margin-left-85px{margin-left:85px}.margin-left-90px{margin-left:90px}.margin-left-95px{margin-left:95px}.margin-left-100px{margin-left:100px}.margin-left-110px{margin-left:110px}.margin-left-120px{margin-left:120px}.margin-left-130px{margin-left:130px}.margin-left-140px{margin-left:140px}.margin-left-150px{margin-left:150px}.margin-left-160px{margin-left:160px}.margin-left-170px{margin-left:170px}.margin-left-180px{margin-left:180px}.margin-left-190px{margin-left:190px}.margin-left-200px{margin-left:200px}.margin-left-300px{margin-left:300px}.margin-left-400px{margin-left:400px}.margin-left-500px{margin-left:500px}.margin-left-600px{margin-left:600px}.margin-left-700px{margin-left:700px}.margin-left-800px{margin-left:800px}.margin-left-1000px{margin-left:1000px}
+.margin-right-1px{margin-right:1px}.margin-right-2px{margin-right:2px}.margin-right-3px{margin-right:3px}.margin-right-4px{margin-right:4px}.margin-right-5px{margin-right:5px}.margin-right-6px{margin-right:6px}.margin-right-7px{margin-right:7px}.margin-right-8px{margin-right:8px}.margin-right-9px{margin-right:9px}.margin-right-10px{margin-right:10px}.margin-right-11px{margin-right:11px}.margin-right-12px{margin-right:12px}.margin-right-14px{margin-right:14px}.margin-right-15px{margin-right:15px}.margin-right-20px{margin-right:20px}.margin-right-25px{margin-right:25px}.margin-right-30px{margin-right:30px}.margin-right-35px{margin-right:35px}.margin-right-40px{margin-right:40px}.margin-right-45px{margin-right:45px}.margin-right-50px{margin-right:50px}.margin-right-55px{margin-right:55px}.margin-right-60px{margin-right:60px}.margin-right-65px{margin-right:65px}.margin-right-70px{margin-right:70px}.margin-right-75px{margin-right:75px}.margin-right-80px{margin-right:80px}.margin-right-85px{margin-right:85px}.margin-right-90px{margin-right:90px}.margin-right-95px{margin-right:95px}.margin-right-100px{margin-right:100px}.margin-right-110px{margin-right:110px}.margin-right-120px{margin-right:120px}.margin-right-130px{margin-right:130px}.margin-right-140px{margin-right:140px}.margin-right-150px{margin-right:150px}.margin-right-160px{margin-right:160px}.margin-right-170px{margin-right:170px}.margin-right-180px{margin-right:180px}.margin-right-190px{margin-right:190px}.margin-right-200px{margin-right:200px}.margin-right-300px{margin-right:300px}.margin-right-400px{margin-right:400px}.margin-right-500px{margin-right:500px}.margin-right-600px{margin-right:600px}.margin-right-700px{margin-right:700px}.margin-right-800px{margin-right:800px}.margin-right-1000px{margin-right:1000px}
+.width-1{width:1%}.width-2{width:2%}.width-3{width:3%}.width-4{width:4%}.width-5{width:5%}.width-10{width:10%}.width-15{width:15%}.width-20{width:20%}.width-25{width:25%}.width-30{width:30%}.width-33{width:33%}.width-34{width:34%}.width-35{width:35%}.width-40{width:40%}.width-45{width:45%}.width-50{width:50%}.width-55{width:55%}.width-60{width:60%}.width-65{width:65%}.width-70{width:70%}.width-75{width:75%}.width-80{width:80%}.width-85{width:85%}.width-90{width:90%}.width-95{width:95%}.width-100{width:100%}
+.height-1{height:1%}.height-2{height:2%}.height-3{height:3%}.height-4{height:4%}.height-5{height:5%}.height-10{height:10%}.height-15{height:15%}.height-20{height:20%}.height-25{height:25%}.height-30{height:30%}.height-33{height:33%}.height-34{height:34%}.height-35{height:35%}.height-40{height:40%}.height-45{height:45%}.height-50{height:50%}.height-55{height:55%}.height-60{height:60%}.height-65{height:65%}.height-70{height:70%}.height-75{height:75%}.height-80{height:80%}.height-85{height:85%}.height-90{height:90%}.height-95{height:95%}.height-100{height:100%}
+.width-1vw{width:1vw}.width-2vw{width:2vw}.width-3vw{width:3vw}.width-4vw{width:4vw}.width-5vw{width:5vw}.width-10vw{width:10vw}.width-15vw{width:15vw}.width-20vw{width:20vw}.width-25vw{width:25vw}.width-30vw{width:30vw}.width-33vw{width:33vw}.width-34vw{width:34vw}.width-35vw{width:35vw}.width-40vw{width:40vw}.width-45vw{width:45vw}.width-50vw{width:50vw}.width-55vw{width:55vw}.width-60vw{width:60vw}.width-65vw{width:65vw}.width-70vw{width:70vw}.width-75vw{width:75vw}.width-80vw{width:80vw}.width-85vw{width:85vw}.width-90vw{width:90vw}.width-95vw{width:95vw}.width-100vw{width:100vw}
+.height-1vh{height:1vh}.height-2vh{height:2vh}.height-3vh{height:3vh}.height-4vh{height:4vh}.height-5vh{height:5vh}.height-10vh{height:10vh}.height-15vh{height:15vh}.height-20vh{height:20vh}.height-25vh{height:25vh}.height-30vh{height:30vh}.height-33vh{height:33vh}.height-34vh{height:34vh}.height-35vh{height:35vh}.height-40vh{height:40vh}.height-45vh{height:45vh}.height-50vh{height:50vh}.height-55vh{height:55vh}.height-60vh{height:60vh}.height-65vh{height:65vh}.height-70vh{height:70vh}.height-75vh{height:75vh}.height-80vh{height:80vh}.height-85vh{height:85vh}.height-90vh{height:90vh}.height-95vh{height:95vh}.height-100vh{height:100vh}
+.w-1{width:1%}.w-2{width:2%}.w-3{width:3%}.w-4{width:4%}.w-5{width:5%}.w-10{width:10%}.w-15{width:15%}.w-20{width:20%}.w-25{width:25%}.w-30{width:30%}.w-33{width:33%}.w-34{width:34%}.w-35{width:35%}.w-40{width:40%}.w-45{width:45%}.w-50{width:50%}.w-55{width:55%}.w-60{width:60%}.w-65{width:65%}.w-70{width:70%}.w-75{width:75%}.w-80{width:80%}.w-85{width:85%}.w-90{width:90%}.w-95{width:95%}.w-100{width:100%}
+.h-1{height:1%}.h-2{height:2%}.h-3{height:3%}.h-4{height:4%}.h-5{height:5%}.h-10{height:10%}.h-15{height:15%}.h-20{height:20%}.h-25{height:25%}.h-30{height:30%}.h-33{height:33%}.h-34{height:34%}.h-35{height:35%}.h-40{height:40%}.h-45{height:45%}.h-50{height:50%}.h-55{height:55%}.h-60{height:60%}.h-65{height:65%}.h-70{height:70%}.h-75{height:75%}.h-80{height:80%}.h-85{height:85%}.h-90{height:90%}.h-95{height:95%}.h-100{height:100%}
+.w-1vw{width:1vw}.w-2vw{width:2vw}.w-3vw{width:3vw}.w-4vw{width:4vw}.w-5vw{width:5vw}.w-10vw{width:10vw}.w-15vw{width:15vw}.w-20vw{width:20vw}.w-25vw{width:25vw}.w-30vw{width:30vw}.w-33vw{width:33vw}.w-34vw{width:34vw}.w-35vw{width:35vw}.w-40vw{width:40vw}.w-45vw{width:45vw}.w-50vw{width:50vw}.w-55vw{width:55vw}.w-60vw{width:60vw}.w-65vw{width:65vw}.w-70vw{width:70vw}.w-75vw{width:75vw}.w-80vw{width:80vw}.w-85vw{width:85vw}.w-90vw{width:90vw}.w-95vw{width:95vw}.w-100vw{width:100vw}
+.h-1vh{height:1vh}.h-2vh{height:2vh}.h-3vh{height:3vh}.h-4vh{height:4vh}.h-5vh{height:5vh}.h-10vh{height:10vh}.h-15vh{height:15vh}.h-20vh{height:20vh}.h-25vh{height:25vh}.h-30vh{height:30vh}.h-33vh{height:33vh}.h-34vh{height:34vh}.h-35vh{height:35vh}.h-40vh{height:40vh}.h-45vh{height:45vh}.h-50vh{height:50vh}.h-55vh{height:55vh}.h-60vh{height:60vh}.h-65vh{height:65vh}.h-70vh{height:70vh}.h-75vh{height:75vh}.h-80vh{height:80vh}.h-85vh{height:85vh}.h-90vh{height:90vh}.h-95vh{height:95vh}.h-100vh{height:100vh}
+.width-1px{width:1px!important}.width-2px{width:2px!important}.width-3px{width:3px!important}.width-4px{width:4px!important}.width-5px{width:5px!important}.width-10px{width:10px!important}.width-15px{width:15px!important}.width-20px{width:20px!important}.width-25px{width:25px!important}.width-30px{width:30px!important}.width-33px{width:33px!important}.width-25px{width:25px!important}.width-40px{width:40px!important}.width-45px{width:45px!important}.width-50px{width:50px!important}.width-75px{width:75px!important}.width-100px{width:100px!important}.width-110px{width:110px!important}.width-120px{width:120px!important}.width-130px{width:130px!important}.width-140px{width:140px!important}.width-150px{width:150px!important}.width-160px{width:160px!important}.width-170px{width:170px!important}.width-180px{width:180px!important}.width-190px{width:190px!important}.width-200px{width:200px!important}.width-210px{width:210px!important}.width-220px{width:220px!important}.width-230px{width:230px!important}.width-240px{width:240px!important}.width-250px{width:250px!important}.width-260px{width:260px!important}.width-270px{width:270px!important}.width-280px{width:280px!important}.width-290px{width:290px!important}.width-300px{width:300px!important}.width-310px{width:310px!important}.width-320px{width:320px!important}.width-330px{width:330px!important}.width-340px{width:340px!important}.width-350px{width:350px!important}.width-360px{width:360px!important}.width-370px{width:370px!important}.width-380px{width:380px!important}.width-390px{width:390px!important}.width-400px{width:400px!important}.width-500px{width:500px!important}.width-600px{width:600px!important}.width-700px{width:700px!important}.width-800px{width:800px!important}.width-1000px{width:1000px!important}
+.height-1px{height:1px!important}.height-2px{height:2px!important}.height-3px{height:3px!important}.height-4px{height:4px!important}.height-5px{height:5px!important}.height-10px{height:10px!important}.height-15px{height:15px!important}.height-20px{height:20px!important}.height-25px{height:25px!important}.height-30px{height:30px!important}.height-33px{height:33px!important}.height-25px{height:25px!important}.height-40px{height:40px!important}.height-45px{height:45px!important}.height-50px{height:50px!important}.height-75px{height:75px!important}.height-100px{height:100px!important}.height-110px{height:110px!important}.height-120px{height:120px!important}.height-130px{height:130px!important}.height-140px{height:140px!important}.height-150px{height:150px!important}.height-160px{height:160px!important}.height-170px{height:170px!important}.height-180px{height:180px!important}.height-190px{height:190px!important}.height-200px{height:200px!important}.height-210px{height:210px!important}.height-220px{height:220px!important}.height-230px{height:230px!important}.height-240px{height:240px!important}.height-250px{height:250px!important}.height-260px{height:260px!important}.height-270px{height:270px!important}.height-280px{height:280px!important}.height-290px{height:290px!important}.height-300px{height:300px!important}.height-310px{height:310px!important}.height-320px{height:320px!important}.height-330px{height:330px!important}.height-340px{height:340px!important}.height-350px{height:350px!important}.height-360px{height:360px!important}.height-370px{height:370px!important}.height-380px{height:380px!important}.height-390px{height:390px!important}.height-400px{height:400px!important}.height-500px{height:500px!important}.height-600px{height:600px!important}.height-700px{height:700px!important}.height-800px{height:800px!important}.height-1000px{height:1000px!important}
+.w-1px{width:1px!important}.w-2px{width:2px!important}.w-3px{width:3px!important}.w-4px{width:4px!important}.w-5px{width:5px!important}.w-10px{width:10px!important}.w-15px{width:15px!important}.w-20px{width:20px!important}.w-25px{width:25px!important}.w-30px{width:30px!important}.w-33px{width:33px!important}.w-25px{width:25px!important}.w-40px{width:40px!important}.w-45px{width:45px!important}.w-50px{width:50px!important}.w-75px{width:75px!important}.w-100px{width:100px!important}.w-110px{width:110px!important}.w-120px{width:120px!important}.w-130px{width:130px!important}.w-140px{width:140px!important}.w-150px{width:150px!important}.w-160px{width:160px!important}.w-170px{width:170px!important}.w-180px{width:180px!important}.w-190px{width:190px!important}.w-200px{width:200px!important}.w-210px{width:210px!important}.w-220px{width:220px!important}.w-230px{width:230px!important}.w-240px{width:240px!important}.w-250px{width:250px!important}.w-260px{width:260px!important}.w-270px{width:270px!important}.w-280px{width:280px!important}.w-290px{width:290px!important}.w-300px{width:300px!important}.w-310px{width:310px!important}.w-320px{width:320px!important}.w-330px{width:330px!important}.w-340px{width:340px!important}.w-350px{width:350px!important}.w-360px{width:360px!important}.w-370px{width:370px!important}.w-380px{width:380px!important}.w-390px{width:390px!important}.w-400px{width:400px!important}.w-500px{width:500px!important}.w-600px{width:600px!important}.w-700px{width:700px!important}.w-800px{width:800px!important}.w-1000px{width:1000px!important}
+.h-1px{height:1px!important}.h-2px{height:2px!important}.h-3px{height:3px!important}.h-4px{height:4px!important}.h-5px{height:5px!important}.h-10px{height:10px!important}.h-15px{height:15px!important}.h-20px{height:20px!important}.h-25px{height:25px!important}.h-30px{height:30px!important}.h-33px{height:33px!important}.h-25px{height:25px!important}.h-40px{height:40px!important}.h-45px{height:45px!important}.h-50px{height:50px!important}.h-75px{height:75px!important}.h-100px{height:100px!important}.h-110px{height:110px!important}.h-120px{height:120px!important}.h-130px{height:130px!important}.h-140px{height:140px!important}.h-150px{height:150px!important}.h-160px{height:160px!important}.h-170px{height:170px!important}.h-180px{height:180px!important}.h-190px{height:190px!important}.h-200px{height:200px!important}.h-210px{height:210px!important}.h-220px{height:220px!important}.h-230px{height:230px!important}.h-240px{height:240px!important}.h-250px{height:250px!important}.h-260px{height:260px!important}.h-270px{height:270px!important}.h-280px{height:280px!important}.h-290px{height:290px!important}.h-300px{height:300px!important}.h-310px{height:310px!important}.h-320px{height:320px!important}.h-330px{height:330px!important}.h-340px{height:340px!important}.h-350px{height:350px!important}.h-360px{height:360px!important}.h-370px{height:370px!important}.h-380px{height:380px!important}.h-390px{height:390px!important}.h-400px{height:400px!important}.h-500px{height:500px!important}.h-600px{height:600px!important}.h-700px{height:700px!important}.h-800px{height:800px!important}.h-1000px{height:1000px!important}
+
+
+/** Font-size */
+.fsize-50{font-size:50%}.fsize-80{font-size:80%}.fsize-90{font-size:90%}.fsize-100{font-size:100%}.fsize-110{font-size:110%}.fsize-120{font-size:120%}.fsize-130{font-size:130%}.fsize-140{font-size:140%}.fsize-150{font-size:150%}.fsize-160{font-size:160%}.fsize-170{font-size:170%}.fsize-180{font-size:180%}.fsize-190{font-size:190%}.fsize-200{font-size:200%}.fsize-300{font-size:300%}.fsize-400{font-size:400%}.fsize-500{font-size:500%}
+.fsize-81{font-size:81%}
+.fsize-82{font-size:82%}
+.fsize-83{font-size:83%}
+.fsize-84{font-size:84%}
+.fsize-85{font-size:85%}
+.fsize-86{font-size:86%}
+.fsize-87{font-size:87%}
+.fsize-88{font-size:88%}
+.fsize-89{font-size:89%}
+.fsize-91{font-size:91%}
+.fsize-92{font-size:92%}
+.fsize-93{font-size:93%}
+.fsize-94{font-size:94%}
+.fsize-95{font-size:95%}
+.fsize-96{font-size:96%}
+.fsize-97{font-size:97%}
+.fsize-98{font-size:98%}
+.fsize-99{font-size:99%}
+/** Rotate */
+.rotate-0{rotate:0deg}.rotate-5{rotate:5deg}.rotate-10{rotate:10deg}.rotate-15{rotate:15deg}.rotate-20{rotate:20deg}.rotate-25{rotate:25deg}.rotate-30{rotate:30deg}.rotate-35{rotate:35deg}.rotate-40{rotate:40deg}.rotate-45{rotate:45deg}.rotate-50{rotate:50deg}.rotate-55{rotate:55deg}.rotate-60{rotate:60deg}.rotate-65{rotate:65deg}.rotate-70{rotate:70deg}.rotate-75{rotate:75deg}.rotate-80{rotate:80deg}.rotate-85{rotate:85deg}.rotate-90{rotate:90deg}.rotate-95{rotate:95deg}.rotate-100{rotate:100deg}.rotate-105{rotate:105deg}.rotate-110{rotate:110deg}.rotate-115{rotate:115deg}.rotate-120{rotate:120deg}.rotate-125{rotate:125deg}.rotate-130{rotate:130deg}.rotate-135{rotate:135deg}.rotate-140{rotate:140deg}.rotate-145{rotate:145deg}.rotate-150{rotate:150deg}.rotate-155{rotate:155deg}.rotate-160{rotate:160deg}.rotate-165{rotate:165deg}.rotate-170{rotate:170deg}.rotate-175{rotate:175deg}.rotate-180{rotate:180deg}.rotate-185{rotate:185deg}.rotate-190{rotate:190deg}.rotate-195{rotate:195deg}.rotate-200{rotate:200deg}.rotate-205{rotate:205deg}.rotate-210{rotate:210deg}.rotate-215{rotate:215deg}.rotate-220{rotate:220deg}.rotate-225{rotate:225deg}.rotate-230{rotate:230deg}.rotate-235{rotate:235deg}.rotate-240{rotate:240deg}.rotate-245{rotate:245deg}.rotate-250{rotate:250deg}.rotate-255{rotate:255deg}.rotate-260{rotate:260deg}.rotate-265{rotate:265deg}.rotate-270{rotate:270deg}.rotate-275{rotate:275deg}.rotate-280{rotate:280deg}.rotate-285{rotate:285deg}.rotate-290{rotate:290deg}.rotate-295{rotate:295deg}.rotate-300{rotate:300deg}.rotate-305{rotate:305deg}.rotate-310{rotate:310deg}.rotate-315{rotate:315deg}.rotate-320{rotate:320deg}.rotate-325{rotate:325deg}.rotate-330{rotate:330deg}.rotate-335{rotate:335deg}.rotate-340{rotate:340deg}.rotate-345{rotate:345deg}.rotate-350{rotate:350deg}.rotate-355{rotate:355deg}
+
+
+/** Grid columns */
+.clear:before, .clear:after{content: " "; display: table;}
+.clear:after {clear: both;}
+.clear {*zoom: 1;}
+.clear-line{clear: both; width: 100%; height: 1px; margin-top: -1px}
+.grid-1:first-child,
+.grid-2:first-child,
+.grid-3:first-child,
+.grid-4:first-child,
+.grid-5:first-child,
+.grid-6:first-child,
+.grid-7:first-child,
+.grid-8:first-child,
+.grid-9:first-child,
+.grid-10:first-child,
+.grid-11:first-child{margin-left:0;}
+.grid-1{width:8.3134403935185%;}
+.grid-2{width:16.648582175926%;}
+.grid-3{width:24.983723958333%;}
+.grid-4{width:33.318865740741%;}
+.grid-5{width:41.654007523148%;}
+.grid-6{width:49.989149305556%;}
+.grid-7{width:58.324291087963%;}
+.grid-8{width:66.65943287037%;}
+.grid-9{width:74.994574652778%;}
+.grid-10{width:83.329716435185%;}
+.grid-11{width:91.664858217593%;}
+.grid-1,
+.grid-2,
+.grid-3,
+.grid-4,
+.grid-5,
+.grid-6,
+.grid-7,
+.grid-8,
+.grid-9,
+.grid-10,
+.grid-11{display:inline; float:left; margin: 0 0 0 0.0%; list-style:none;}
+.first{margin-left:0; clear:left;}
+.full,.grid,.grid-12{display:block; width:100%; clear:both;}
+.full>div:nth-child(1),.grid>div:nth-child(1),.grid-12>div:nth-child(1){margin-left:0; clear:left;}
+
+
+.fx, .flex{display: flex}
+/*.fx>div,.flex>div{width: 100%} */
+.fx-center{display: flex; justify-content: space-between; align-items: center;}
+.fx-center-start{display: flex; justify-content: flex-start; align-items: center;}
+.fx-center-end{display: flex; justify-content: flex-end; align-items: center;}
+.fx-center-around{display: flex; justify-content: space-around; align-items: center;}
+.fx-top{display: flex; justify-content: space-between; align-items: flex-start;}
+.fx-top-start{display: flex; justify-content: flex-start; align-items: flex-start;}
+.fx-bottom{display: flex; justify-content: space-between; align-items: flex-end;}
+.fx-bottom-start{display: flex; justify-content: flex-start; align-items: flex-end;}
+.fx-center-center{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: center;align-items: center;align-content: center;}
+.fx-center-top{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: center;align-items: stretch;align-content: flex-start;}
+.fx-center-bottom{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: center;align-items: flex-end;align-content: flex-end;}
+.fx-left-center{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: flex-start;align-items: center;align-content: center;}
+.fx-left-top{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: flex-start;align-items: stretch;align-content: flex-start;}
+.fx-left-bottom{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: flex-start;align-items: flex-end;align-content: flex-end;}
+.fx-right-center{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: flex-end;align-items: center;align-content: center;}
+.fx-right-top{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: flex-end;align-items: stretch;align-content: flex-start;}
+.fx-right-bottom{display: flex;flex-direction: row;flex-wrap: wrap;justify-content: flex-end;align-items: flex-end;align-content: flex-end;}/** Styles */
+
+.flex-columns {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.flex-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.fl-center {justify-content: center;}
+.fl-start {justify-content: flex-start;}
+.fl-end {justify-content: flex-end;}
+.fl-around {justify-content: space-around;}
+.fl-between {justify-content: space-between;}
+.fl-evenly {justify-content: space-evenly;}
+.fl-align-baseline{align-items: baseline;}
+.fl-align-start{align-items: flex-start;}
+.fl-align-end{align-items: flex-end;}
+.fl-align-center{align-items: center;}
+.fl-align-stretch{align-items: stretch;}
+
+
+html, body {font-family: "sans-serif","sans","Ubuntu Condensed","Ubuntu"; font-size: 100%}
+html, body {
+    background: #2b2b2b;
+    color: #d2d691;
+    width: 100%;
+    height: 100%;
+}
+a{color: #b1dd11;}
+a:hover{color: #c8ff00; text-decoration: underline}
+a:active{color: #82a100;}
+.button,
+button,
+select,
+textarea,
+input[type="button"],
+input[type="text"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+input[type="month"],
+input[type="week"],
+input[type="time"],
+input[type="date"],
+input[type="datetime"],
+input[type="datetime-local"],
+input[list="browsers"],
+input[type="reset"],
+input[type="submit"]{
+    padding: 5px 5px;
+    border-radius: 3px;
+    border: 1px solid #1c1c1c;
+    background: #262626;
+    color: #b1dd11;
+}
+button, select, .button,
+input[type="reset"],
+input[type="submit"] {
+    display: inline-block;
+    /*background-color: #2b2b2b;*/
+    /*color: #b1dd11;*/
+    cursor: pointer;
+}
+button:hover, .button:hover,
+input[type="reset"]:hover,
+input[type="submit"]:hover {
+    background-color: #202020;
+    color: #c8ff00;
+}
+button:active, .button:active,
+input[type="reset"]:active,
+input[type="submit"]:active {
+    background-color: #1c1c1c;
+    color: #c8ff00;
+}
+select, select>option{background-color: inherit;}
+input[type="radio"],
+input[type="checkbox"]{}
+input[type="search"]{}
+input[type="color"]{padding: 0;}
+input[type="reset"]{}
+input[type="file"]{}
+h1{padding: .8rem 0 .5rem}
+h2{padding: .7rem 0 .4rem}
+h3{padding: .6rem 0 .3rem}
+h4{padding: .5rem 0 .2rem}
+h5{padding: .4rem 0 .1rem}
+h6{padding: .3rem 0 .1rem}
+p{padding: .2rem 0 .1rem}
+pre.wrap {white-space: pre-wrap;}
+.container{
+    background: #212121;
+    padding: 10px;
+}
+.link {
+    color: #b1dd11;
+    cursor: pointer;
+    display: inline-block;
+}
+.link:hover {
+    text-decoration: underline;
+    color: #c8ff00;
+}
+.link:active {
+    color: #c8ff00;
+}
+
+/*.color-red {color: red;}
+.color-darkred {color: darkred;}
+.color-orangered {color: orangered;}
+.color-orange {color: orange;}
+.color-darkorange {color: darkorange;}
+.color-blue {color: blue;}
+.color-orangered {color: darkblue;}
+.color-black {color: black;}
+.color-white {color: white;}
+.color-cyan {color: cyan;}
+.color-darkcyan {color: darkcyan;}
+.color-darkslateblue {color: darkslateblue;}
+.color-green {color: green;}
+.color-darkgreen {color: darkgreen;}
+.bg-red {background-color: red;}
+.bg-darkred {background-color: darkred;}
+.bg-orangered {background-color: orangered;}
+.bg-orange {background-color: orange;}
+.bg-darkorange {background-color: darkorange;}
+.bg-blue {background-color: blue;}
+.bg-orangered {background-color: darkblue;}
+.bg-black {background-color: black;}
+.bg-white {background-color: white;}
+.bg-cyan {background-color: cyan;}
+.bg-darkcyan {background-color: darkcyan;}
+.bg-darkslateblue {background-color: darkslateblue;}
+.bg-green {background-color: green;}
+.bg-darkgreen {background-color: darkgreen;}*/
+
+/* @todo new */
+.border-red {border: 1px solid red;}
+.border-darkred {border: 1px solid darkred;}
+.border-orangered {border: 1px solid orangered;}
+.border-orange {border: 1px solid orange;}
+.border-darkorange {border: 1px solid darkorange;}
+.border-blue {border: 1px solid blue;}
+.border-orangered {border: 1px solid darkblue;}
+.border-black {border: 1px solid black;}
+.border-white {border: 1px solid white;}
+.border-cyan {border: 1px solid cyan;}
+.border-darkcyan {border: 1px solid darkcyan;}
+.border-darkslateblue {border: 1px solid darkslateblue;}
+.border-green {border: 1px solid green;}
+.border-darkgreen {border: 1px solid darkgreen;}
+
+
+.color-indianred{color:#CD5C5C}
+.color-lightcoral{color:#F08080}
+.color-salmon{color:#FA8072}
+.color-darksalmon{color:#E9967A}
+.color-lightsalmon{color:#FFA07A}
+.color-crimson{color:#DC143C}
+.color-red{color:#FF0000}
+.color-firebrick{color:#B22222}
+.color-darkred{color:#8B0000}
+.color-pink{color:#FFC0CB}
+.color-lightpink{color:#FFB6C1}
+.color-hotpink{color:#FF69B4}
+.color-deeppink{color:#FF1493}
+.color-mediumvioletred{color:#C71585}
+.color-palevioletred{color:#DB7093}
+.color-lightsalmon{color:#FFA07A}
+.color-coral{color:#FF7F50}
+.color-tomato{color:#FF6347}
+.color-orangered{color:#FF4500}
+.color-darkorange{color:#FF8C00}
+.color-orange{color:#FFA500}
+.color-gold{color:#FFD700}
+.color-yellow{color:#FFFF00}
+.color-lightyellow{color:#FFFFE0}
+.color-lemonchiffon{color:#FFFACD}
+.color-lightgoldenrodyellow{color:#FAFAD2}
+.color-papayawhip{color:#FFEFD5}
+.color-moccasin{color:#FFE4B5}
+.color-peachpuff{color:#FFDAB9}
+.color-palegoldenrod{color:#EEE8AA}
+.color-khaki{color:#F0E68C}
+.color-darkkhaki{color:#BDB76B}
+.color-lavender{color:#E6E6FA}
+.color-thistle{color:#D8BFD8}
+.color-plum{color:#DDA0DD}
+.color-violet{color:#EE82EE}
+.color-orchid{color:#DA70D6}
+.color-fuchsia{color:#FF00FF}
+.color-magenta{color:#FF00FF}
+.color-mediumorchid{color:#BA55D3}
+.color-mediumpurple{color:#9370DB}
+.color-rebeccapurple{color:#663399}
+.color-blueviolet{color:#8A2BE2}
+.color-darkviolet{color:#9400D3}
+.color-darkorchid{color:#9932CC}
+.color-darkmagenta{color:#8B008B}
+.color-purple{color:#800080}
+.color-indigo{color:#4B0082}
+.color-slateblue{color:#6A5ACD}
+.color-darkslateblue{color:#483D8B}
+.color-mediumslateblue{color:#7B68EE}
+.color-greenyellow{color:#ADFF2F}
+.color-chartreuse{color:#7FFF00}
+.color-lawngreen{color:#7CFC00}
+.color-lime{color:#00FF00}
+.color-limegreen{color:#32CD32}
+.color-palegreen{color:#98FB98}
+.color-lightgreen{color:#90EE90}
+.color-mediumspringgreen{color:#00FA9A}
+.color-springgreen{color:#00FF7F}
+.color-mediumseagreen{color:#3CB371}
+.color-seagreen{color:#2E8B57}
+.color-forestgreen{color:#228B22}
+.color-green{color:#008000}
+.color-darkgreen{color:#006400}
+.color-yellowgreen{color:#9ACD32}
+.color-olivedrab{color:#6B8E23}
+.color-olive{color:#808000}
+.color-darkolivegreen{color:#556B2F}
+.color-mediumaquamarine{color:#66CDAA}
+.color-darkseagreen{color:#8FBC8B}
+.color-lightseagreen{color:#20B2AA}
+.color-darkcyan{color:#008B8B}
+.color-teal{color:#008080}
+.color-aqua{color:#00FFFF}
+.color-cyan{color:#00FFFF}
+.color-lightcyan{color:#E0FFFF}
+.color-paleturquoise{color:#AFEEEE}
+.color-aquamarine{color:#7FFFD4}
+.color-turquoise{color:#40E0D0}
+.color-mediumturquoise{color:#48D1CC}
+.color-darkturquoise{color:#00CED1}
+.color-cadetblue{color:#5F9EA0}
+.color-steelblue{color:#4682B4}
+.color-lightsteelblue{color:#B0C4DE}
+.color-powderblue{color:#B0E0E6}
+.color-lightblue{color:#ADD8E6}
+.color-skyblue{color:#87CEEB}
+.color-lightskyblue{color:#87CEFA}
+.color-deepskyblue{color:#00BFFF}
+.color-dodgerblue{color:#1E90FF}
+.color-cornflowerblue{color:#6495ED}
+.color-mediumslateblue{color:#7B68EE}
+.color-royalblue{color:#4169E1}
+.color-blue{color:#0000FF}
+.color-mediumblue{color:#0000CD}
+.color-darkblue{color:#00008B}
+.color-navy{color:#000080}
+.color-midnightblue{color:#191970}
+.color-cornsilk{color:#FFF8DC}
+.color-blanchedalmond{color:#FFEBCD}
+.color-bisque{color:#FFE4C4}
+.color-navajowhite{color:#FFDEAD}
+.color-wheat{color:#F5DEB3}
+.color-burlywood{color:#DEB887}
+.color-tan{color:#D2B48C}
+.color-rosybrown{color:#BC8F8F}
+.color-sandybrown{color:#F4A460}
+.color-goldenrod{color:#DAA520}
+.color-darkgoldenrod{color:#B8860B}
+.color-peru{color:#CD853F}
+.color-chocolate{color:#D2691E}
+.color-saddlebrown{color:#8B4513}
+.color-sienna{color:#A0522D}
+.color-brown{color:#A52A2A}
+.color-maroon{color:#800000}
+.color-white{color:#FFFFFF}
+.color-snow{color:#FFFAFA}
+.color-honeydew{color:#F0FFF0}
+.color-mintcream{color:#F5FFFA}
+.color-azure{color:#F0FFFF}
+.color-aliceblue{color:#F0F8FF}
+.color-ghostwhite{color:#F8F8FF}
+.color-whitesmoke{color:#F5F5F5}
+.color-seashell{color:#FFF5EE}
+.color-beige{color:#F5F5DC}
+.color-oldlace{color:#FDF5E6}
+.color-floralwhite{color:#FFFAF0}
+.color-ivory{color:#FFFFF0}
+.color-antiquewhite{color:#FAEBD7}
+.color-linen{color:#FAF0E6}
+.color-lavenderblush{color:#FFF0F5}
+.color-mistyrose{color:#FFE4E1}
+.color-name{color:Hex Code}
+.color-gainsboro{color:#DCDCDC}
+.color-lightgray{color:#D3D3D3}
+.color-silver{color:#C0C0C0}
+.color-darkgray{color:#A9A9A9}
+.color-gray{color:#808080}
+.color-dimgray{color:#696969}
+.color-lightslategray{color:#778899}
+.color-slategray{color:#708090}
+.color-darkslategray{color:#2F4F4F}
+.color-black{color:#000000}
+
+.bg-indianred{background-color:#CD5C5C}
+.bg-lightcoral{background-color:#F08080}
+.bg-salmon{background-color:#FA8072}
+.bg-darksalmon{background-color:#E9967A}
+.bg-lightsalmon{background-color:#FFA07A}
+.bg-crimson{background-color:#DC143C}
+.bg-red{background-color:#FF0000}
+.bg-firebrick{background-color:#B22222}
+.bg-darkred{background-color:#8B0000}
+
+.bg-pink{background-color:#FFC0CB}
+.bg-lightpink{background-color:#FFB6C1}
+.bg-hotpink{background-color:#FF69B4}
+.bg-deeppink{background-color:#FF1493}
+.bg-mediumvioletred{background-color:#C71585}
+.bg-palevioletred{background-color:#DB7093}
+
+.bg-lightsalmon{background-color:#FFA07A}
+.bg-coral{background-color:#FF7F50}
+.bg-tomato{background-color:#FF6347}
+.bg-orangered{background-color:#FF4500}
+.bg-darkorange{background-color:#FF8C00}
+.bg-orange{background-color:#FFA500}
+
+.bg-gold{background-color:#FFD700}
+.bg-yellow{background-color:#FFFF00}
+.bg-lightyellow{background-color:#FFFFE0}
+.bg-lemonchiffon{background-color:#FFFACD}
+.bg-lightgoldenrodyellow{background-color:#FAFAD2}
+.bg-papayawhip{background-color:#FFEFD5}
+.bg-moccasin{background-color:#FFE4B5}
+.bg-peachpuff{background-color:#FFDAB9}
+.bg-palegoldenrod{background-color:#EEE8AA}
+.bg-khaki{background-color:#F0E68C}
+.bg-darkkhaki{background-color:#BDB76B}
+
+.bg-lavender{background-color:#E6E6FA}
+.bg-thistle{background-color:#D8BFD8}
+.bg-plum{background-color:#DDA0DD}
+.bg-violet{background-color:#EE82EE}
+.bg-orchid{background-color:#DA70D6}
+.bg-fuchsia{background-color:#FF00FF}
+.bg-magenta{background-color:#FF00FF}
+.bg-mediumorchid{background-color:#BA55D3}
+.bg-mediumpurple{background-color:#9370DB}
+.bg-rebeccapurple{background-color:#663399}
+.bg-blueviolet{background-color:#8A2BE2}
+.bg-darkviolet{background-color:#9400D3}
+.bg-darkorchid{background-color:#9932CC}
+.bg-darkmagenta{background-color:#8B008B}
+.bg-purple{background-color:#800080}
+.bg-indigo{background-color:#4B0082}
+.bg-slateblue{background-color:#6A5ACD}
+.bg-darkslateblue{background-color:#483D8B}
+.bg-mediumslateblue{background-color:#7B68EE}
+
+.bg-greenyellow{background-color:#ADFF2F}
+.bg-chartreuse{background-color:#7FFF00}
+.bg-lawngreen{background-color:#7CFC00}
+.bg-lime{background-color:#00FF00}
+.bg-limegreen{background-color:#32CD32}
+.bg-palegreen{background-color:#98FB98}
+.bg-lightgreen{background-color:#90EE90}
+.bg-mediumspringgreen{background-color:#00FA9A}
+.bg-springgreen{background-color:#00FF7F}
+.bg-mediumseagreen{background-color:#3CB371}
+.bg-seagreen{background-color:#2E8B57}
+.bg-forestgreen{background-color:#228B22}
+.bg-green{background-color:#008000}
+.bg-darkgreen{background-color:#006400}
+.bg-yellowgreen{background-color:#9ACD32}
+.bg-olivedrab{background-color:#6B8E23}
+.bg-olive{background-color:#808000}
+.bg-darkolivegreen{background-color:#556B2F}
+.bg-mediumaquamarine{background-color:#66CDAA}
+.bg-darkseagreen{background-color:#8FBC8B}
+.bg-lightseagreen{background-color:#20B2AA}
+.bg-darkcyan{background-color:#008B8B}
+.bg-teal{background-color:#008080}
+
+.bg-aqua{background-color:#00FFFF}
+.bg-cyan{background-color:#00FFFF}
+.bg-lightcyan{background-color:#E0FFFF}
+.bg-paleturquoise{background-color:#AFEEEE}
+.bg-aquamarine{background-color:#7FFFD4}
+.bg-turquoise{background-color:#40E0D0}
+.bg-mediumturquoise{background-color:#48D1CC}
+.bg-darkturquoise{background-color:#00CED1}
+.bg-cadetblue{background-color:#5F9EA0}
+.bg-steelblue{background-color:#4682B4}
+.bg-lightsteelblue{background-color:#B0C4DE}
+.bg-powderblue{background-color:#B0E0E6}
+.bg-lightblue{background-color:#ADD8E6}
+.bg-skyblue{background-color:#87CEEB}
+.bg-lightskyblue{background-color:#87CEFA}
+.bg-deepskyblue{background-color:#00BFFF}
+.bg-dodgerblue{background-color:#1E90FF}
+.bg-cornflowerblue{background-color:#6495ED}
+.bg-mediumslateblue{background-color:#7B68EE}
+.bg-royalblue{background-color:#4169E1}
+.bg-blue{background-color:#0000FF}
+.bg-mediumblue{background-color:#0000CD}
+.bg-darkblue{background-color:#00008B}
+.bg-navy{background-color:#000080}
+.bg-midnightblue{background-color:#191970}
+
+.bg-cornsilk{background-color:#FFF8DC}
+.bg-blanchedalmond{background-color:#FFEBCD}
+.bg-bisque{background-color:#FFE4C4}
+.bg-navajowhite{background-color:#FFDEAD}
+.bg-wheat{background-color:#F5DEB3}
+.bg-burlywood{background-color:#DEB887}
+.bg-tan{background-color:#D2B48C}
+.bg-rosybrown{background-color:#BC8F8F}
+.bg-sandybrown{background-color:#F4A460}
+.bg-goldenrod{background-color:#DAA520}
+.bg-darkgoldenrod{background-color:#B8860B}
+.bg-peru{background-color:#CD853F}
+.bg-chocolate{background-color:#D2691E}
+.bg-saddlebrown{background-color:#8B4513}
+.bg-sienna{background-color:#A0522D}
+.bg-brown{background-color:#A52A2A}
+.bg-maroon{background-color:#800000}
+
+.bg-white{background-color:#FFFFFF}
+.bg-snow{background-color:#FFFAFA}
+.bg-honeydew{background-color:#F0FFF0}
+.bg-mintcream{background-color:#F5FFFA}
+.bg-azure{background-color:#F0FFFF}
+.bg-aliceblue{background-color:#F0F8FF}
+.bg-ghostwhite{background-color:#F8F8FF}
+.bg-whitesmoke{background-color:#F5F5F5}
+.bg-seashell{background-color:#FFF5EE}
+.bg-beige{background-color:#F5F5DC}
+.bg-oldlace{background-color:#FDF5E6}
+.bg-floralwhite{background-color:#FFFAF0}
+.bg-ivory{background-color:#FFFFF0}
+.bg-antiquewhite{background-color:#FAEBD7}
+.bg-linen{background-color:#FAF0E6}
+.bg-lavenderblush{background-color:#FFF0F5}
+.bg-mistyrose{background-color:#FFE4E1}
+
+.bg-gainsboro{background-color:#DCDCDC}
+.bg-lightgray{background-color:#D3D3D3}
+.bg-silver{background-color:#C0C0C0}
+.bg-darkgray{background-color:#A9A9A9}
+.bg-gray{background-color:#808080}
+.bg-dimgray{background-color:#696969}
+.bg-lightslategray{background-color:#778899}
+.bg-slategray{background-color:#708090}
+.bg-darkslategray{background-color:#2F4F4F}
+.bg-black{background-color:#000000}
+
+.bg-gray-200 {background-color: rgb(200,200,200);}
+.bg-gray-150 {background-color: rgb(150,150,150);}
+.bg-gray-130 {background-color: rgb(130,130,130);}
+.bg-gray-120 {background-color: rgb(120,120,120);}
+.bg-gray-110 {background-color: rgb(110,110,110);}
+.bg-gray-100 {background-color: rgb(100,100,100);}
+.bg-gray-90 {background-color: rgb(90,90,90);}
+.bg-gray-80 {background-color: rgb(80,80,80);}
+.bg-gray-70 {background-color: rgb(70,70,70);}
+.bg-gray-60 {background-color: rgb(60,60,60);}
+.bg-gray-50 {background-color: rgb(50,50,50);}
+.bg-gray-40 {background-color: rgb(40,40,40);}
+.bg-gray-30 {background-color: rgb(30,30,30);}
+.bg-gray-20 {background-color: rgb(20,20,20);}
+.bg-gray-10 {background-color: rgb(10,10,10);}
+.line-none{border-bottom: none; border-top: none;border-right: none;border-left: none;}
+.line-top{border-top: 1px solid }
+.line-top-none{border-bottom: none; border-right: none;}
+
+
+
+/* new  */
+.text-underline{
+    text-decoration: underline
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
